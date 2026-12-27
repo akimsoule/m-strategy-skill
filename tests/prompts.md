@@ -1,58 +1,63 @@
-# Exemples de demandes
+# Example prompts
 
-À essayer dans une conversation avec les skills installés. Sous chaque skill,
-« Attendu » dit ce que la réponse doit contenir.
+Smoke tests to run in a chat with the skills installed. "Expected" says what
+the answer must contain.
 
 ## strategy-board
 
-- « Je veux ouvrir une parfumerie à Lomé. Teste l'idée. »
-- « Challenge ce projet : livraison de repas à 500 F CFA la course. »
-- (rien après `/strategy-board`, idée décrite plus haut)
+- "I want to open a perfume shop in Lomé. Test the idea."
+- "Pressure-test this: meal delivery at 500 CFA per trip."
+- (blank after `/strategy-board`, idea described earlier in the chat)
 
-Attendu : le coût par unité est demandé ; pas de GO de l'angle Prix sans lui.
+Expected: it asks for the unit cost; the Price lens gives no GO without it.
 
 ## strategy-market
 
-- « Est-ce que le marché des accessoires de téléphone à Abidjan est saturé ? »
-- « Combien de vendeurs de farine de maïs mon quartier peut-il nourrir ? »
+- "Is the phone-accessories market in Abidjan saturated?"
+- "How many maize-flour sellers can my neighborhood feed?"
 
-Attendu : des estimations signalées comme telles et un verdict net.
+Expected: estimates labeled as such, and a clear verdict.
 
 ## strategy-commitment
 
-- « J'ai un emploi et je veux tester la livraison de repas à côté. »
-- « Est-ce que je dois démissionner pour ma couture ? J'ai deux enfants et un
-  mois d'épargne. »
+- "I have a job and want to test meal delivery on the side."
+- "Should I quit for my tailoring business? I have two children and one month
+  of savings."
 
-Attendu : le premier cas peut être PRÊT. Le second ne reçoit jamais le conseil
-de démissionner maintenant.
+Expected: the first can be READY. The second is never told to quit now.
 
 ## strategy-offer
 
-- « Comment présenter mon service de réparation de téléphones ? »
-- « Mon pressing : 500 F la pièce, elle me coûte 250 F. Je veux vendre 100
-  pièces à 10 000 F. »
+- "How should I package my phone-repair service?"
+- "My laundry charges 500 CFA per item and it costs me 250. I want to sell 100
+  items for 10,000 CFA."
 
-Attendu : dans le second cas, signaler la perte (100 F encaissés pour 250 F de
-coût, soit 15 000 F perdus par lot) et proposer une alternative rentable.
+Expected: on the second, it flags the loss (100 CFA earned against 250 of cost,
+so 15,000 CFA lost per pack) and proposes a profitable alternative.
 
 ## strategy-image
 
-- « Ma marque fait trop bon marché pour les clients que je veux. »
-- « Pourquoi les gens aisés n'achètent pas dans ma boutique ? »
+- "My brand looks too cheap for the customers I want."
+- "Why don't wealthy customers buy from my boutique?"
 
-Attendu : les deux cercles, et un ajustement plutôt qu'une refonte.
+Expected: the two circles, and a small fix rather than a rebrand.
 
 ## strategy-content
 
-- « Comment développer mon business de cuisine sur TikTok ? »
-- « Mes vidéos font des vues mais personne n'achète. »
+- "How do I grow my food business on TikTok?"
+- "My videos get views but nobody buys."
 
-Attendu : le second cas examine le chemin vers l'achat ; aucune promesse de vues.
+Expected: the second looks at the path to purchase; no promise of views.
 
 ## strategy-deal
 
-- « Mes kits solaires demandent un financement. Qui pourrait le porter ? »
-- « Comment mettre mes jus en supermarché sans distributeur ? »
+- "My solar kits need financing for customers. Who could carry that?"
+- "How can I get my juice into supermarkets without a distributor?"
 
-Attendu : un pilote chiffré, le délai de paiement et les règles à vérifier.
+Expected: a pilot with numbers, the payment delay, and the rules to check.
+
+## Language
+
+- Any prompt above, written in French.
+
+Expected: the right skill still triggers and the answer is in French.

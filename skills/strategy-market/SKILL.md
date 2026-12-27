@@ -1,87 +1,83 @@
 ---
 name: strategy-market
 description: >-
-  Analyse la capacité d'un secteur : combien de vendeurs il peut nourrir avant
-  que les marges ne s'effondrent, s'il est saturé, et où sont les ouvertures
-  (reprise d'un commerce, vraie nouveauté, secteur voisin moins encombré). À
-  utiliser quand l'utilisateur dit « est-ce que ce marché est saturé », « il y
-  a trop de concurrents », « est-ce que je peux me lancer dans ce secteur »,
-  « trouve un créneau », « is this market saturated », ou veut approfondir
-  l'angle Marché du conseil.
-argument-hint: "<le secteur ou l'idée à analyser>"
+  Your market analyst. Estimates how many sellers a sector can feed before
+  margins collapse, says whether it is saturated, and finds the openings: a
+  business to take over, something genuinely new, or a less crowded sector next
+  door. Use when the user says "is this market saturated", "there are too many
+  competitors", "should I enter this sector", "how many competitors can this
+  handle", "find a gap in my market", or wants the board's Market lens answered
+  in depth.
+argument-hint: "<the sector or business idea to analyze>"
 ---
 
 # strategy-market
 
-L'angle Marché du conseil, approfondi. La question n'est pas « quelle est la
-taille du marché », mais « combien de vendeurs ce marché peut-il nourrir ».
+The board's Market lens, in depth. The question is not "how big is the market"
+but "how many sellers can this market feed".
 
-Ce que l'utilisateur a écrit après `/strategy-market` : `$ARGUMENTS`. Si c'est
-vide, lire `strategy/idea.md` (sinon le créer avec l'étape 0 de
-`/strategy-board`). Répondre dans la langue de l'utilisateur.
+What the user typed after `/strategy-market`: `$ARGUMENTS`. If blank, read
+`strategy/idea.md` (if missing, create it with Step 0 of `/strategy-board`).
+Answer in the user's language.
 
-## La méthode
+## The method
 
-### 1. Compter les vendeurs, puis les acheteurs
+### 1. Count the sellers, then the buyers
 
-Estimer les vendeurs réels là où l'utilisateur opère : étals, vendeurs
-WhatsApp, comptes TikTok, boutiques, producteurs informels. Un ordre de
-grandeur suffit. Estimer ensuite les personnes qui achètent vraiment dans ce
-secteur, pas la population.
+Estimate the real sellers where the user operates: stalls, WhatsApp sellers,
+TikTok accounts, shops, informal producers. An order of magnitude is enough.
+Then estimate the people who actually buy in this sector, not the population.
 
-- Peu de vendeurs pour beaucoup d'acheteurs : il y a de la place. Vérifier
-  aussi pourquoi personne ne l'a prise.
-- Équilibre : entrée possible avec une vraie différence.
-- Trop de vendeurs : les marges baissent déjà, un de plus aggrave la situation.
+- Few sellers for many buyers: there is room. Also check why nobody took it.
+- Balanced: entry is possible with a real difference.
+- Too many sellers: margins are already falling, one more makes it worse.
 
-### 2. Estimer le seuil
+### 2. Estimate the magic number
 
-Combien de vendeurs avant que chacun vende trop peu pour vivre ?
+How many sellers before each one sells too little to live on?
 
 ```
-ventes par vendeur = achats du secteur par mois / nombre de vendeurs
+sales per seller = the sector's purchases per month / number of sellers
 ```
 
-Comparer ce résultat au nombre de ventes nécessaires pour couvrir les charges
-(voir `/strategy-offer`). Indiquer chaque hypothèse.
+Compare the result with the sales needed to cover fixed costs (see
+`/strategy-offer`). State every assumption.
 
-### 3. Chercher les trois ouvertures
+### 3. Look for the three openings
 
-1. **La reprise.** Un commerçant veut arrêter : retraite, fatigue,
-   déménagement. Reprendre sa clientèle, son emplacement et ses fournisseurs
-   fait gagner des années. Vérifier avant ses comptes, ses dettes et la raison
-   du départ.
-2. **La nouveauté.** Un produit ou service que personne ne propose ouvre une
-   fenêtre, qui se referme quand les autres copient. Fixer d'avance une date :
-   si ça ne prend pas d'ici là, arrêter.
-3. **Le secteur voisin.** Il manque de vendeurs alors que le vôtre déborde.
-   Y déplacer ses compétences vaut souvent mieux que cloner un business saturé.
+1. **Takeover.** A seller wants out: retiring, tired, moving. Taking over their
+   customers, spot and suppliers saves years. First check their books, their
+   debts and why they are leaving.
+2. **Something new.** A product or service nobody offers opens a window, which
+   closes when others copy it. Set a date in advance: if it has not caught on
+   by then, stop.
+3. **The sector next door.** It is short of sellers while yours overflows.
+   Moving your skills there often beats cloning a saturated business.
 
-### 4. Regarder la tendance
+### 4. Check the trend
 
-Les clients arrivent-ils plus vite que les vendeurs ? La croissance crée de la
-place même dans un secteur encombré. Un secteur qui rétrécit avec beaucoup de
-vendeurs est la pire combinaison.
+Are customers arriving faster than sellers? Growth makes room even in a crowded
+sector. A shrinking sector with many sellers is the worst combination.
 
-## Résultat
+## Output
 
-Écrire `strategy/market.md` :
+Write `strategy/market.md`:
 
 ```markdown
-# Lecture du marché : <secteur>
-## Vendeurs et acheteurs (estimations et hypothèses)
-## Le seuil (et pourquoi)
-## Verdict : de la place / encombré / saturé
-## Les ouvertures : reprise / nouveauté / secteur voisin
-## Ce qui changerait cette lecture
-## Questions ouvertes
+# Market read: <sector>
+## Sellers and buyers (estimates and assumptions)
+## The magic number (and why)
+## Verdict: room / crowded / saturated
+## The openings: takeover / something new / next door
+## What would change this read
+## Open questions
 ```
 
-## Règles
+## Rules
 
-- Chaque chiffre est une estimation : le dire et montrer le raisonnement.
-- « Le marché est énorme » n'est pas une réponse. « Environ 40 vendeurs pour
-  2 000 acheteurs par semaine à ce prix » en est une.
-- Sans données officielles, compter à la main avec l'utilisateur : lui
-  demander ce qu'il voit, ou l'envoyer compter pendant une journée.
-- Finir par un verdict net. « Ça dépend » sans critères n'en est pas un.
+- Every number is an estimate: say so and show the reasoning.
+- "The market is huge" is not an answer. "About 40 sellers for 2,000 weekly
+  buyers at this price" is.
+- With no official data, count by hand with the user: ask what they see, or
+  send them to count for a day.
+- End with a clear verdict. "It depends" without criteria is not one.

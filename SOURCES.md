@@ -1,61 +1,58 @@
-# Sources des idées
+# Where the ideas come from
 
-D'où vient chaque idée du pack :
+- **Verified**: said in the linked video.
+- **Adapted**: the video says something close; the difference is noted.
+- **Addition**: does not come from the videos.
 
-- **Vérifié** : dit dans la vidéo liée.
-- **Adapté** : la vidéo dit quelque chose de proche ; la différence est notée.
-- **Ajout** : ne vient pas des vidéos.
+Checked on December 26, 2026 against automatic transcripts of 17 videos posted
+on December 19 and 21, 2026 (two of them identical). That is a small sample of
+the channel and does not represent the whole method. The transcripts are not
+published here.
 
-Vérification faite le 26 décembre 2026 sur les transcriptions automatiques de
-17 vidéos publiées les 19 et 21 décembre 2026 (dont deux identiques). C'est un
-petit extrait de la chaîne : il ne représente pas toute la méthode. Les
-transcriptions ne sont pas publiées ici.
+| Idea | Skill | Status | Video |
+| --- | --- | --- | --- |
+| A sector feeds a limited number of sellers; too many hurts everyone | market, board | Verified | [market](https://www.tiktok.com/@mister_strategies/video/7721570423804120341) |
+| Take over from someone who wants out | market | Adapted: presented as a rule the state would impose, not as advice to a founder | [market](https://www.tiktok.com/@mister_strategies/video/7721570423804120341) |
+| Something new gets a limited time to prove itself | market | Adapted, same remark; "others copy it" is an addition | [market](https://www.tiktok.com/@mister_strategies/video/7721570423804120341) |
+| Move to the neighboring sector that is short of people (farming rather than banking) | market | Verified | [market](https://www.tiktok.com/@mister_strategies/video/7721570423804120341) |
+| A business is an exchange of energy for money | commitment, board | Verified | [exchange](https://www.tiktok.com/@mister_strategies/video/7721570082249362740) |
+| Invest in someone else's main business | commitment | Verified | [exchange](https://www.tiktok.com/@mister_strategies/video/7721570082249362740) |
+| Desire keeps you going, money keeps you fed: a mix of both | commitment | Verified | [passion](https://www.tiktok.com/@mister_strategies/video/7721082926951304468) |
+| Know the trade before starting | commitment, board | Verified | [perfume 1](https://www.tiktok.com/@mister_strategies/video/7721577607153601813) |
+| Stop what has not sold for years | commitment, image | Verified | [cooking](https://www.tiktok.com/@mister_strategies/video/7721573771496197396) |
+| State a public goal and accept bothering people | commitment, board | Adapted: the goal quoted is to be number 15 | [perfume 1](https://www.tiktok.com/@mister_strategies/video/7721577607153601813), [perfume 2](https://www.tiktok.com/@mister_strategies/video/7721576400909618452) |
+| A counted pack at a fixed price, in three sizes | offer | Verified | [laundry](https://www.tiktok.com/@mister_strategies/video/7721572913094069556) |
+| A subscription with a cap and no carry-over | offer | Verified; saying so before the purchase is an addition | [laundry](https://www.tiktok.com/@mister_strategies/video/7721572913094069556) |
+| Compare with the by-the-piece price | offer | Adapted: the calculation is made, the honesty of the reference is an addition | [laundry](https://www.tiktok.com/@mister_strategies/video/7721572913094069556) |
+| Grouped pickup and delivery, related service by a partner | offer | Verified | [laundry](https://www.tiktok.com/@mister_strategies/video/7721572913094069556) |
+| A limited pre-sale, then gradual growth | offer | Verified | [cooking](https://www.tiktok.com/@mister_strategies/video/7721573771496197396) |
+| Let customers compose the range | offer | Verified | [perfume 2](https://www.tiktok.com/@mister_strategies/video/7721576400909618452) |
+| Too expensive for the core customers, unless you have access to wealthy ones | image, board | Verified | [cooking](https://www.tiktok.com/@mister_strategies/video/7721573771496197396) |
+| Exist on the market rather than aim for first place | image | Verified | [perfume 2](https://www.tiktok.com/@mister_strategies/video/7721576400909618452) |
+| The product or business in the account name; two accounts | content | Verified | [algorithm](https://www.tiktok.com/@mister_strategies/video/7721081559012429077) |
+| Hook in the first second | content | Verified | [advertising](https://www.tiktok.com/@mister_strategies/video/7721077444056485141), [algorithm](https://www.tiktok.com/@mister_strategies/video/7721081559012429077) |
+| Keep the same target | content | Verified | [algorithm](https://www.tiktok.com/@mister_strategies/video/7721081559012429077) |
+| Entertain first, place the product in the video | content | Verified | [entertain](https://www.tiktok.com/@mister_strategies/video/7721087946283027713), [algorithm](https://www.tiktok.com/@mister_strategies/video/7721081559012429077), [product = you](https://www.tiktok.com/@mister_strategies/video/7721081444440771860) |
+| Humor carries videos to hidden buyers | content | Verified | [humor](https://www.tiktok.com/@mister_strategies/video/7721578058288811285) |
+| The product is also the person | content, board | Verified | [product = you](https://www.tiktok.com/@mister_strategies/video/7721081444440771860) |
+| Get past shyness | board, content | Verified | [shyness](https://www.tiktok.com/@mister_strategies/video/7721077364343573781) |
+| A series of products dedicated to personalities | content | Verified; the precautions are an addition | [perfume 2](https://www.tiktok.com/@mister_strategies/video/7721576400909618452) |
+| Solar financed by a bank and repaid through the bill | deal | Verified | [solar 1](https://www.tiktok.com/@mister_strategies/video/7721568197824105749), [solar 2](https://www.tiktok.com/@mister_strategies/video/7721568607792123188) |
+| Start with a pilot, installment close to the usual bill | deal | Verified | [solar 2](https://www.tiktok.com/@mister_strategies/video/7721568607792123188) |
+| Sell the problem solved, not the product | offer | Addition |  |
+| Unit cost, margin and break-even | offer, board, deal | Addition |  |
+| Savings, dependents, stopping limit | commitment | Addition |  |
+| Test alongside a job | commitment, board | Addition, **against the source** ("exchange" rejects the side business) |  |
+| Sector trend, sales-per-seller formula | market | Addition |  |
+| At most one sales video in five | content | Addition; the source mentions one product video a month | [entertain](https://www.tiktok.com/@mister_strategies/video/7721087946283027713) |
+| The path to purchase | content | Addition |  |
+| Payment delay, customer protection, local rules | deal | Addition; the source allows cut-offs and equipment removal | [solar 1](https://www.tiktok.com/@mister_strategies/video/7721568197824105749), [solar 2](https://www.tiktok.com/@mister_strategies/video/7721568607792123188) |
 
-| Idée | Skill | Statut | Vidéo |
-|---|---|---|---|
-| Un secteur nourrit un nombre limité de vendeurs ; trop de vendeurs pénalise tout le monde | market, board | Vérifié | [marché](https://www.tiktok.com/@mister_strategies/video/7721570423804120341) |
-| Reprendre le commerce de quelqu'un qui veut partir | market | Adapté : proposé comme une règle que l'État imposerait, pas comme un conseil individuel | [marché](https://www.tiktok.com/@mister_strategies/video/7721570423804120341) |
-| Une nouveauté a un temps limité pour faire ses preuves | market | Adapté, même remarque ; « les autres copient » est un ajout | [marché](https://www.tiktok.com/@mister_strategies/video/7721570423804120341) |
-| Aller vers le secteur voisin qui manque de monde (agriculture plutôt que banque) | market | Vérifié | [marché](https://www.tiktok.com/@mister_strategies/video/7721570423804120341) |
-| Le business est un échange d'énergie contre de l'argent | commitment, board | Vérifié | [troc](https://www.tiktok.com/@mister_strategies/video/7721570082249362740) |
-| Investir dans l'activité principale de quelqu'un d'autre | commitment | Vérifié | [troc](https://www.tiktok.com/@mister_strategies/video/7721570082249362740) |
-| L'envie fait tenir, l'argent fait vivre : un mélange des deux | commitment | Vérifié | [passion](https://www.tiktok.com/@mister_strategies/video/7721082926951304468) |
-| Connaître le métier avant de se lancer | commitment, board | Vérifié | [parfum 1](https://www.tiktok.com/@mister_strategies/video/7721577607153601813) |
-| Arrêter ce qui ne se vend pas depuis des années | commitment, image | Vérifié | [cuisine](https://www.tiktok.com/@mister_strategies/video/7721573771496197396) |
-| Annoncer un objectif public et accepter de déranger | commitment, board | Adapté : l'objectif cité est d'être numéro 15 | [parfum 1](https://www.tiktok.com/@mister_strategies/video/7721577607153601813), [parfum 2](https://www.tiktok.com/@mister_strategies/video/7721576400909618452) |
-| Lot compté à prix fixe, en trois tailles | offer | Vérifié | [pressing](https://www.tiktok.com/@mister_strategies/video/7721572913094069556) |
-| Abonnement avec plafond non cumulable | offer | Vérifié ; prévenir avant l'achat est un ajout | [pressing](https://www.tiktok.com/@mister_strategies/video/7721572913094069556) |
-| Comparer au prix à la pièce | offer | Adapté : le calcul est fait, l'honnêteté de la référence est un ajout | [pressing](https://www.tiktok.com/@mister_strategies/video/7721572913094069556) |
-| Collecte et livraison groupées, service voisin par un partenaire | offer | Vérifié | [pressing](https://www.tiktok.com/@mister_strategies/video/7721572913094069556) |
-| Prévente limitée, puis augmentation progressive | offer | Vérifié | [cuisine](https://www.tiktok.com/@mister_strategies/video/7721573771496197396) |
-| Laisser les clients composer la gamme | offer | Vérifié | [parfum 2](https://www.tiktok.com/@mister_strategies/video/7721576400909618452) |
-| Trop cher pour la clientèle de base, sauf accès aux clients aisés | image, board | Vérifié | [cuisine](https://www.tiktok.com/@mister_strategies/video/7721573771496197396) |
-| Exister sur le marché plutôt que viser la première place | image | Vérifié | [parfum 2](https://www.tiktok.com/@mister_strategies/video/7721576400909618452) |
-| Le produit ou l'entreprise dans le nom du compte ; deux comptes | content | Vérifié | [algorithme](https://www.tiktok.com/@mister_strategies/video/7721081559012429077) |
-| Accrocher dès la première seconde | content | Vérifié | [publicité](https://www.tiktok.com/@mister_strategies/video/7721077444056485141), [algorithme](https://www.tiktok.com/@mister_strategies/video/7721081559012429077) |
-| Garder la même cible | content | Vérifié | [algorithme](https://www.tiktok.com/@mister_strategies/video/7721081559012429077) |
-| Divertir d'abord, placer le produit dans la vidéo | content | Vérifié | [divertir](https://www.tiktok.com/@mister_strategies/video/7721087946283027713), [algorithme](https://www.tiktok.com/@mister_strategies/video/7721081559012429077), [produit = vous](https://www.tiktok.com/@mister_strategies/video/7721081444440771860) |
-| L'humour fait circuler jusqu'aux acheteurs cachés | content | Vérifié | [humour](https://www.tiktok.com/@mister_strategies/video/7721578058288811285) |
-| Le produit, c'est aussi la personne | content, board | Vérifié | [produit = vous](https://www.tiktok.com/@mister_strategies/video/7721081444440771860) |
-| Dépasser sa timidité | board, content | Vérifié | [timidité](https://www.tiktok.com/@mister_strategies/video/7721077364343573781) |
-| Une série de produits dédiés à des personnalités | content | Vérifié ; les précautions sont un ajout | [parfum 2](https://www.tiktok.com/@mister_strategies/video/7721576400909618452) |
-| Solaire financé par une banque et remboursé sur la facture | deal | Vérifié | [solaire 1](https://www.tiktok.com/@mister_strategies/video/7721568197824105749), [solaire 2](https://www.tiktok.com/@mister_strategies/video/7721568607792123188) |
-| Commencer par un pilote, mensualité proche de la facture habituelle | deal | Vérifié | [solaire 2](https://www.tiktok.com/@mister_strategies/video/7721568607792123188) |
-| Vendre le problème résolu, pas le produit | offer | Ajout |  |
-| Coût par unité, marge et seuil de rentabilité | offer, board, deal | Ajout |  |
-| Épargne, personnes à charge, limite d'arrêt | commitment | Ajout |  |
-| Tester à côté de son emploi | commitment, board | Ajout, **contraire à la source** (« troc » refuse le business secondaire) |  |
-| Tendance du secteur, formule des ventes par vendeur | market | Ajout |  |
-| Au plus une vidéo de vente sur cinq | content | Ajout ; la source parle d'une vidéo produit par mois | [divertir](https://www.tiktok.com/@mister_strategies/video/7721087946283027713) |
-| Le chemin vers l'achat | content | Ajout |  |
-| Délai de paiement, protection du client, règles locales | deal | Ajout ; la source prévoit coupure et retrait du matériel | [solaire 1](https://www.tiktok.com/@mister_strategies/video/7721568197824105749), [solaire 2](https://www.tiktok.com/@mister_strategies/video/7721568607792123188) |
+## Left out on purpose
 
-## Laissé de côté volontairement
-
-- Les prix du pressing comme modèle : 100 tenues à 10 000 reviennent à 100
-  l'unité, contre 500 à la pièce. La vidéo juge elle-même ce prix un peu bas et
-  propose d'autres tailles. Le pack impose de calculer le coût d'abord.
-- Les vidéos sur les objets oubliés dans les poches des clients : risque pour
-  leur vie privée.
-- Les moqueries envers une partie du public et l'idée que tout entrepreneur
-  doit être sur TikTok.
+- The laundry prices as a model: 100 items for 10,000 comes to 100 each, against
+  500 by the piece. The video itself finds that a little low and suggests other
+  sizes. This pack works out the cost first.
+- Videos about items forgotten in customers' pockets: a risk to their privacy.
+- Mocking part of the audience, and the idea that every entrepreneur must be on
+  TikTok.

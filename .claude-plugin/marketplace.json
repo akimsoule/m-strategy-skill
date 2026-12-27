@@ -1,14 +1,14 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "m-strategy-skill",
-  "description": "Sept skills Claude pour tester un business avant de le lancer",
+  "description": "The M. Strategy skill pack for Claude",
   "owner": {
     "name": "akimsoule"
   },
   "plugins": [
     {
       "name": "m-strategy-skill",
-      "description": "Sept skills en français pour tester un business avant de le lancer : conseil, marché, engagement, offre et marge, image, contenu, accords.",
+      "description": "Seven Claude skills that test a business before you launch it: a board, a market analyst, a founder check, an offer designer with margin and break-even, an image audit, a content plan and a deal architect.",
       "source": "./",
       "category": "productivity",
       "homepage": "https://github.com/akimsoule/m-strategy-skill"

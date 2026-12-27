@@ -1,95 +1,92 @@
 ---
 name: strategy-deal
 description: >-
-  Trouve un acteur installé (banque, opérateur mobile money, distributeur,
-  employeur, école, programme public) dont la facturation, le crédit, la
-  distribution ou la crédibilité peut porter le produit, et conçoit un pilote
-  où les trois parties gagnent. À utiliser quand l'utilisateur dit « comment
-  financer mes clients », « m'associer avec une grande entreprise », « faire
-  distribuer mon produit », « paiement en plusieurs fois », « partner with a
-  big company », ou a un produit qui demande une infrastructure qu'il ne peut
-  pas construire.
-argument-hint: "<le produit qui a besoin d'un partenaire>"
+  Your deal architect. Finds an established player (bank, mobile money
+  operator, distributor, employer, school, public program) whose billing,
+  credit, distribution or credibility can carry the product, and designs a
+  pilot where all three parties win. Use when the user says "how do I finance
+  my customers", "partner with a big company", "get my product distributed",
+  "let customers pay in installments", "creative deal structure", or has a
+  product that needs infrastructure they cannot build.
+argument-hint: "<the product or service that needs a partner>"
 ---
 
 # strategy-deal
 
-Au lieu d'affronter les acteurs installés, se brancher sur ce qu'ils possèdent
-déjà. L'exemple type : des panneaux solaires pour les foyers, financés par une
-banque et remboursés par petites sommes sur la facture d'électricité. Le foyer
-s'équipe avec peu d'avance, la banque passe par un circuit de paiement
-existant, et la compagnie garde ses clients. C'est un schéma pour réfléchir,
-pas un accord existant.
+Instead of fighting established players, plug into what they already own. The
+model case: solar panels for homes, financed by a bank and repaid in small
+amounts through the electricity bill. The home gets equipped with little
+upfront, the bank uses an existing payment channel, and the utility keeps its
+customers. It is a pattern to think with, not an existing agreement.
 
-Ce que l'utilisateur a écrit après `/strategy-deal` : `$ARGUMENTS`. Si c'est
-vide, lire `strategy/idea.md` et `strategy/offer.md` s'il existe. Répondre dans
-la langue de l'utilisateur.
+What the user typed after `/strategy-deal`: `$ARGUMENTS`. If blank, read
+`strategy/idea.md`, and `strategy/offer.md` if it exists. Answer in the user's
+language.
 
-## La méthode
+## The method
 
-### 1. Nommer ce qui manque
+### 1. Name what is missing
 
-Facturation, crédit, recouvrement, distribution, confiance, licence,
-logistique. Être précis : « la distribution » est vague, « atteindre 10 000
-foyers par mois » ne l'est pas.
+Billing, credit, collection, distribution, trust, licensing, logistics. Be
+specific: "distribution" is vague, "reaching 10,000 homes a month" is not.
 
-### 2. Trouver qui le possède déjà
+### 2. Find who already owns it
 
-Pour chaque besoin : qui l'a, et que cherche-t-il ? L'accord existe là où le
-produit résout le problème du partenaire pendant que le partenaire résout
-celui de l'utilisateur. Pistes : banques et microfinance, opérateurs mobile
-money, tontines et coopératives, grossistes et grandes boutiques, employeurs,
-écoles, mairies, ONG, communautés religieuses, entrepreneurs complémentaires.
+For each need: who has it, and what do they want? The deal exists where the
+product solves the partner's problem while the partner solves the user's.
+Leads: banks and microfinance, mobile money operators, savings groups and
+cooperatives, wholesalers and large shops, employers, schools, city councils,
+NGOs, religious communities, complementary entrepreneurs.
 
-### 3. Concevoir l'accord à trois gagnants
+### 3. Design the three-way win
 
-Pour chaque partenaire possible :
+For each possible partner:
 
-- **Ce qu'il apporte** : facturation, crédit, rayon, crédibilité.
-- **Ce qu'il gagne** : un problème réglé, un revenu, un risque réduit.
-- **Ce qui peut mal tourner pour lui** : impayés, réputation, charge de
-  travail, et comment l'accord l'absorbe (pilote réduit, exposition plafonnée).
-- **Ce que risque le client** : coût total, conséquences d'un retard, sortie
-  possible.
+- **What they bring**: billing, credit, shelf space, credibility.
+- **What they gain**: a problem solved, revenue, less risk.
+- **What can go wrong for them**: defaults, reputation, workload, and how the
+  deal absorbs it (small pilot, capped exposure).
+- **What the customer risks**: total cost, what happens if they pay late, how
+  they can leave.
 
-Chercher l'équivalent de « la facture » : un flux qui encaisse déjà
-régulièrement (recharge, salaire, cotisation, frais de scolarité).
+Look for the equivalent of "the bill": a flow that already collects money
+regularly (airtime top-up, salary, membership dues, school fees).
 
-### 4. Vérifier que l'utilisateur y gagne
+### 4. Check the user still wins
 
-Refaire la marge de `/strategy-offer` avec la commission du partenaire, le
-délai de paiement et les impayés. Un partenaire qui paie à 60 jours peut vider
-la trésorerie d'une petite entreprise même si chaque vente est rentable.
+Redo the margin from `/strategy-offer` with the partner's commission, the
+payment delay and defaults. A partner who pays after 60 days can drain a small
+business's cash even if every sale is profitable.
 
-### 5. Commencer par un pilote
+### 5. Start with a pilot
 
-Un quartier, un lot de clients, un cycle de paiement. Aligner la mensualité sur
-ce que le client paie déjà, pour qu'il ne sente pas de charge en plus. Définir le critère de
-réussite avant d'approcher qui que ce soit.
+One neighborhood, one batch of customers, one payment cycle. Match the
+installment to what the customer already pays, so it does not feel like an
+extra cost. Define the success metric before approaching anyone.
 
-## Résultat
+## Output
 
-Écrire `strategy/deal.md` :
+Write `strategy/deal.md`:
 
 ```markdown
-# Carte des accords : <produit>
-## Ce qui manque
-## Partenaires possibles (3 à 5 : ce qu'ils ont, ce qu'ils cherchent)
-## Le meilleur montage (trois gagnants)
-## Les chiffres pour l'utilisateur (marge, délai de paiement, impayés)
-## Le pilote : taille, durée, critère de réussite
-## La demande : la phrase à dire au partenaire
-## Ce qui tuerait cet accord
+# Deal map: <product>
+## What is missing
+## Possible partners (3 to 5: what they have, what they want)
+## The best structure (three winners)
+## The numbers for the user (margin, payment delay, defaults)
+## The pilot: size, duration, success metric
+## The ask: the sentence to say to the partner
+## What would kill this deal
 ```
 
-## Règles
+## Rules
 
-- Si une partie perd, l'accord ne durera pas.
-- Ne pas demander « un partenariat » : proposer un pilote et son critère.
-- Ne pas faire d'une coupure d'eau, d'électricité ou de salaire le moyen de
-  pression en cas d'impayé. Prévoir report, reprise du matériel ou garantie.
-- Crédit, assurance et collecte d'argent sont souvent réglementés : faire
-  vérifier les règles locales et le contrat par un professionnel **avant**
-  d'encaisser le premier client du pilote.
-- Ne jamais affirmer qu'un partenaire est intéressé sans l'avoir vérifié.
-- Si aucun partenaire ne convient, le dire et expliquer pourquoi.
+- If one party loses, the deal will not last.
+- Do not ask for "a partnership": propose a pilot and its metric.
+- Do not use cutting off water, power or wages as leverage against late payers.
+  Plan for deferral, equipment return or a guarantee.
+- Credit, insurance and collecting money are often regulated: have a
+  professional check the local rules and the contract **before** taking money
+  from the first pilot customer.
+- Never claim a partner is interested without checking.
+- If no partner fits, say so and explain why.

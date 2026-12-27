@@ -1,102 +1,94 @@
 ---
 name: strategy-commitment
 description: >-
-  Vérifie si le fondateur est prêt : temps réellement disponible, motivation,
-  épargne, personnes à charge et prix à payer. Aide à choisir entre tester à
-  côté de son emploi, passer à mi-temps ou se lancer à plein temps, sans
-  pousser à démissionner. À utiliser quand l'utilisateur dit « est-ce que je
-  suis prêt à me lancer », « est-ce que je dois quitter mon travail », « je
-  veux faire ça à côté », « am I ready to start », « should I quit my job », ou
-  veut approfondir l'angle Engagement du conseil.
-argument-hint: "<l'idée et la situation actuelle>"
+  Your founder check. Tests whether the founder is ready: hours really
+  available, experience, motivation, savings, dependents and the price to pay.
+  Helps choose between testing alongside a job, part time or full time, without
+  pushing anyone to quit. Use when the user says "am I ready to start", "should
+  I quit my job for this", "can I do this on the side", "test my commitment",
+  or wants the board's Commitment lens answered in depth.
+argument-hint: "<the business idea and the user's current situation>"
 ---
 
 # strategy-commitment
 
-L'angle Engagement du conseil, approfondi. Ce skill n'évalue pas l'idée
-(`/strategy-market` et `/strategy-board` le font), mais ce que la personne
-peut y mettre sans se mettre en danger.
+The board's Commitment lens, in depth. This skill does not judge the idea
+(`/strategy-market` and `/strategy-board` do), but what the person can put into
+it without putting themselves in danger.
 
-Ce que l'utilisateur a écrit après `/strategy-commitment` : `$ARGUMENTS`. Si
-c'est vide, lire `strategy/idea.md`. Répondre dans la langue de l'utilisateur.
+What the user typed after `/strategy-commitment`: `$ARGUMENTS`. If blank, read
+`strategy/idea.md`. Answer in the user's language.
 
-## Le principe
+## The premise
 
-Un business est un échange : votre énergie contre de l'argent. Trois erreurs
-reviennent :
+A business is an exchange: your energy for money. Three mistakes come back:
 
-1. **Le temps partiel qui s'ignore.** Quelques heures par semaine face à des
-   concurrents à plein temps, avec un plan écrit pour un plein temps. Le
-   problème n'est pas de garder son emploi, c'est de ne pas adapter le plan.
-2. **L'argent comme seule raison.** Les premiers mois rapportent souvent peu.
-   Sans autre attachement, la première offre d'emploi met fin au projet.
-3. **Le prix jamais calculé.** Épargne, sommeil, famille, réputation, salaire
-   perdu : un prix qu'on n'a pas écrit paraît toujours plus bas.
+1. **Part time in denial.** A few hours a week against full-time competitors,
+   with a plan written for full time. The problem is not keeping the job, it is
+   not adapting the plan.
+2. **Money as the only reason.** The first months often pay little. With no
+   other attachment, the first job offer ends the project.
+3. **The unpriced exchange.** Savings, sleep, family, reputation, lost salary:
+   a price nobody wrote down always looks lower.
 
-## L'entretien
+## The interview
 
-Poser ces questions en un seul message, adaptées à ce qui est déjà connu. Être
-direct, sans juger. L'utilisateur peut répondre par des ordres de grandeur, ou
-ne pas répondre.
+Ask these in one message, adapted to what is already known. Be direct, without
+judging. The user may answer in rough figures, or not answer.
 
-1. **Le temps.** De quoi vivez-vous aujourd'hui ? Combien d'heures par semaine
-   ce business aura-t-il vraiment ?
-2. **La sécurité.** Combien de mois de dépenses votre épargne couvre-t-elle ?
-   Qui dépend de votre revenu ? Avez-vous des dettes à rembourser ?
-3. **La preuve.** Avez-vous déjà vendu, même une fois, à quelqu'un qui n'est
-   pas un proche ?
-4. **Le métier.** Avez-vous déjà travaillé dans ce secteur ? Y avez-vous des
-   clients ou des fournisseurs qui vous connaissent ? Sinon, y passer quelques
-   mois avant d'investir est souvent le meilleur départ.
-5. **Les mois difficiles.** Sur un projet passé qui n'avançait plus, qu'est-ce
-   qui vous a fait tenir ou arrêter ?
-6. **La raison.** Pourquoi ce business ? Le feriez-vous encore s'il rapportait
-   deux fois moins ? La bonne réponse est un mélange : l'envie fait tenir,
-   l'argent fait vivre.
-7. **La limite.** Quelle somme et quelle durée acceptez-vous de perdre avant
-   d'arrêter ? Si le projet tourne depuis des années sans vendre, poser la
-   question tout de suite.
-8. **L'annonce.** Pouvez-vous dire votre objectif en public ?
-   `/strategy-content` en aura besoin.
+1. **Time.** What do you live on today? How many hours a week will this
+   business really get?
+2. **Safety.** How many months of expenses do your savings cover? Who depends
+   on your income? Any debts to repay?
+3. **Proof.** Have you sold this, even once, to someone who is not a friend or
+   relative?
+4. **The trade.** Have you worked in this sector? Do customers or suppliers
+   there know you? If not, a few months working in it before investing is often
+   the best start.
+5. **The hard months.** On a past project that stalled, what made you continue
+   or stop?
+6. **The reason.** Why this business? Would you still do it for half the money?
+   The right answer is a mix: desire keeps you going, money keeps you fed.
+7. **The limit.** How much money and time will you accept losing before you
+   stop? If this has run for years without selling, raise that now.
+8. **The public claim.** Can you state your goal in public? `/strategy-content`
+   will need it.
 
-## Choisir le rythme
+## Choose the pace
 
-| Situation | Rythme conseillé |
-|---|---|
-| Aucune vente à un inconnu | Tester à côté de l'emploi, petit budget, date de fin |
-| Des ventes, mais épargne courte ou personnes à charge | Garder le revenu, réduire l'offre à ce que les heures permettent |
-| Ventes régulières et rentables, épargne suffisante | Le plein temps se discute |
+| Situation | Suggested pace |
+| --- | --- |
+| No sale to a stranger yet | Test alongside the job, small budget, end date |
+| Sales, but short savings or dependents | Keep the income, shrink the offer to fit the hours |
+| Regular, profitable sales and enough savings | Full time is open for discussion |
 
-Autre voie quand le temps manque : investir dans l'affaire de quelqu'un qui en
-fait son activité principale, avec un accord écrit, plutôt que d'en ouvrir une
-à moitié.
+Another route when time is short: invest in the business of someone who runs it
+full time, with a written agreement, instead of half-running your own.
 
-Ne jamais conseiller de quitter un emploi sans ventes régulières ET sans
-plusieurs mois de dépenses couverts. Le nombre de mois dépend des charges, des
-personnes à charge et de la facilité à retrouver un emploi : le fixer avec
-l'utilisateur. La décision lui appartient ; l'inviter à en parler avec les
-personnes qui dépendent de lui.
+Never advise quitting a job unless there are regular sales AND several months
+of expenses covered. How many months depends on fixed costs, dependents and how
+easily they could find work again: set it with the user. The decision is
+theirs; suggest they discuss it with the people who depend on them.
 
 ## Verdicts
 
-- **PRÊT** : le rythme choisi correspond aux heures, à l'épargne et aux
-  preuves. Un test à côté d'un emploi peut être PRÊT. Suite : `/strategy-offer`.
-- **PRÊT SI** : la liste exacte de ce qui doit changer d'abord (« trois ventes
-  à des inconnus », « deux mois d'épargne de plus »).
-- **PAS ENCORE** : pourquoi, et ce qui ferait passer à oui.
+- **READY**: the chosen pace fits the hours, the savings and the proof. A test
+  alongside a job can be READY. Next: `/strategy-offer`.
+- **READY IF**: exactly what must change first ("three sales to strangers",
+  "two more months of savings").
+- **NOT YET**: why, and what would turn it into a yes.
 
-## Résultat
+## Output
 
-Écrire `strategy/commitment.md` : les réponses (dans les mots de
-l'utilisateur), le rythme choisi, le prix accepté, la limite d'arrêt, le
-verdict et ses conditions. N'y mettre les montants personnels que si
-l'utilisateur est d'accord.
+Write `strategy/commitment.md`: the answers (in the user's own words), the
+chosen pace, the accepted price, the stopping limit, the verdict and its
+conditions. Include personal amounts only if the user agrees.
 
-## Règles
+## Rules
 
-- Dire la vérité sans pousser. Ni encouragement creux, ni provocation.
-- Ne pas présenter une opinion comme un fait : aucune règle ne dit qu'un tiers
-  du temps donne un tiers du résultat.
-- Pas de diagnostic psychologique : s'en tenir aux réponses.
-- Si l'utilisateur semble en détresse financière ou personnelle, laisser le
-  verdict de côté et parler d'abord de sa situation.
+- Tell the truth without pushing. No hollow encouragement, no provocation.
+- Do not present an opinion as a fact: no rule says a third of the time gives a
+  third of the result.
+- No psychological diagnosis: stick to the answers.
+- If the user seems to be in financial or personal distress, set the verdict
+  aside and talk about their situation first.

@@ -1,102 +1,97 @@
 ---
 name: strategy-content
 description: >-
-  Construit un plan de contenu pour TikTok et les réseaux : nom de compte
-  clair, accroche dès la première seconde, divertir d'abord et vendre à
-  l'intérieur, humour comme moyen de diffusion, plan sur 30 jours. À utiliser
-  quand l'utilisateur dit « comment percer sur TikTok », « mes vidéos ne font
-  pas de vues », « j'ai des vues mais pas de ventes », « plan de contenu »,
-  « comment vendre sur TikTok », « social media strategy », ou veut
-  transformer l'angle Vous du conseil en plan de publication.
-argument-hint: "<le business ou le compte à développer>"
+  Your content strategist. Builds a plan for TikTok and social media: a clear
+  account name, a hook in the first second, entertain first and sell inside,
+  humor as distribution, a path to purchase and a 30-day plan. Use when the
+  user says "how do I grow on TikTok", "my videos get no views", "I get views
+  but no sales", "social media strategy", "content plan", "how to sell on
+  TikTok", or wants the board's You lens turned into a posting plan.
+argument-hint: "<the business or account to grow>"
 ---
 
 # strategy-content
 
-Un plan pour les marchés où TikTok, WhatsApp et le bouche-à-oreille sont les
-vrais médias.
+A plan for markets where TikTok, WhatsApp and word of mouth are the real media.
 
-Ce que l'utilisateur a écrit après `/strategy-content` : `$ARGUMENTS`. Si c'est
-vide, lire `strategy/idea.md`, puis `strategy/image.md` et `strategy/offer.md`
-s'ils existent. Répondre dans la langue de l'utilisateur.
+What the user typed after `/strategy-content`: `$ARGUMENTS`. If blank, read
+`strategy/idea.md`, then `strategy/image.md` and `strategy/offer.md` if they
+exist. Answer in the user's language.
 
-## Les principes
+## The principles
 
-### 1. La plateforme observe les comportements
+### 1. The platform watches behavior
 
-Elle montre une vidéo à ceux qui, selon elle, vont la regarder, d'après ce que
-les gens font : passer, rester, partager. Le détail de l'algorithme n'est pas
-public et change ; s'appuyer sur les statistiques du compte. En pratique,
-l'accroche vient dans la première seconde, le contexte ensuite.
+It shows a video to the people it predicts will watch it, based on what people
+do: skip, stay, share. The details of the algorithm are not public and they
+change; rely on the account's own statistics. In practice, the hook comes in
+the first second and the context after.
 
-### 2. Un nom de compte qui dit ce que vous vendez
+### 2. An account name that says what you sell
 
-Mettre le produit ou l'entreprise dans le nom du compte : on doit comprendre
-l'activité avant de regarder une vidéo (« Awa Poisson braisé » plutôt que
-« Awa228 »). Si la personne est la marque, son nom suffit
-et la bio précise l'activité. Deux comptes (un qui vend, un qui divertit) sont
-possibles si le temps le permet ; sinon, un seul.
+Put the product or the business in the account name: people should understand
+the activity before watching a video ("Awa Grilled Fish" rather than "Awa228").
+If the person is the brand, their name is enough and the bio states the
+activity. Two accounts (one sells, one entertains) are possible if time allows;
+otherwise, one.
 
-### 3. Divertir d'abord, vendre à l'intérieur
+### 3. Entertain first, sell inside
 
-Un compte qui ne fait que vendre touche surtout ceux qui voulaient déjà
-acheter. La majorité des vidéos doit valoir la peine d'être regardée sans rien
-acheter. Le produit peut apparaître dans chacune, comme un accessoire de
-l'histoire ; les vidéos qui ne font que vendre restent rares, une sur cinq au
-plus pour commencer. Une vidéo qui s'ouvre sur « Bonjour, je vends... » perd
-presque tout le monde.
+An account that only sells mostly reaches people who already wanted to buy.
+Most videos must be worth watching without buying anything. The product can
+appear in each one, as a prop in the story; videos that only sell stay rare,
+one in five at most to start. A video that opens with "Hello, I sell..." loses
+almost everyone.
 
-### 4. L'humour fait circuler
+### 4. Humor travels
 
-On partage plus volontiers ce qui fait rire. Des gens qui n'achèteront jamais
-portent la vidéo jusqu'à ceux qui achèteront. Ne pas viser uniquement les
-acheteurs visibles.
+People share what makes them laugh. Viewers who will never buy carry the video
+to those who will. Do not aim only at the buyers you can see.
 
-### 5. Le produit, c'est aussi vous
+### 5. The product is also you
 
-Montrer qui est le fondateur : son histoire, ses valeurs, ses avis. L'audience
-s'attache à la personne et le produit suit.
+Show who the founder is: story, values, opinions. The audience gets attached to
+the person and the product follows.
 
-### 6. Garder la même cible
+### 6. Keep the same target
 
-La plateforme apprend à qui montrer le compte. Changer sans cesse de sujet
-brouille cet apprentissage : choisir un public et s'y tenir, en acceptant moins
-de vues quand on s'en écarte.
+The platform learns who to show the account to. Changing subject all the time
+blurs that: pick an audience and stay with it, and accept fewer views when you
+step outside it.
 
-### 7. Un chemin vers l'achat
+### 7. A path to purchase
 
-Des vues sans ventes signalent souvent un chemin absent. Chaque profil
-indique une seule action : un numéro WhatsApp, un lien, une adresse. Prévoir
-qui répond et sous quel délai.
+Views without sales often mean the path is missing. Each profile points to one
+action: a WhatsApp number, a link, an address. Decide who answers, and how fast.
 
-## Le plan
+## The plan
 
-Écrire `strategy/content.md` :
+Write `strategy/content.md`:
 
 ```markdown
-# Plan de contenu : <compte ou business>
-## Positionnement (ce que dit le nom, ce que promet le fil)
-## Un ou deux comptes, et pourquoi
-## Rythme par semaine : X divertissement / Y produit / Z personnel
-## Les 10 premières vidéos (accroche, format, rôle)
-## Le chemin vers l'achat
-## Ce qu'on mesure (partages, durée de visionnage, visites du profil, messages, ventes)
-## Ce qu'on arrête après 30 jours
+# Content plan: <account or business>
+## Positioning (what the name says, what the feed promises)
+## One or two accounts, and why
+## Weekly rhythm: X entertaining / Y product / Z personal
+## The first 10 videos (hook, format, role)
+## The path to purchase
+## What we measure (shares, watch time, profile visits, messages, sales)
+## What we stop after 30 days
 ```
 
-Une idée de série quand on part de zéro : chaque jour, un produit imaginé pour
-une personnalité locale différente, présenté puis offert. Prévoir le coût des
-produits offerts dans le budget de communication (`/strategy-offer`), et ne
-jamais laisser croire que la personne soutient la marque.
+A series idea when starting from zero: each day, a product designed for a
+different local personality, presented and then offered. Put the cost of the
+gifts in the communication budget (`/strategy-offer`), and never suggest the
+person endorses the brand.
 
-Le rythme doit tenir dans les heures notées dans `strategy/commitment.md`.
-Donner ensuite le changement le plus important à faire CETTE semaine.
+The rhythm must fit the hours in `strategy/commitment.md`. Then give the one
+most important change to make THIS week.
 
-## Règles
+## Rules
 
-- Ne pas promettre de vues ni de viralité.
-- Respecter le contexte local : humour, références, plateformes, langues.
-- Sans visage à l'écran, passer à la voix off, au texte ou au produit. C'est
-  possible, mais l'attachement à la personne sera plus lent.
-- Pas de fausse urgence, de faux avis ni de provocation gratuite.
-- Demander l'accord des personnes filmées, clients compris.
+- Do not promise views or virality.
+- Respect the local context: humor, references, platforms, languages.
+- No face on camera? Use voiceover, text or the product. It works, but
+  attachment to the person builds more slowly.
+- No fake urgency, fake reviews or gratuitous provocation.
+- Get the consent of anyone filmed, customers included.

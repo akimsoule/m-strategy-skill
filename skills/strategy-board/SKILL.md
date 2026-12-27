@@ -1,120 +1,115 @@
 ---
 name: strategy-board
 description: >-
-  Conseil d'administration pour tester une idée de business avant de la
-  lancer. Quatre membres l'examinent, chacun avec un seul angle : Marché
-  (combien de vendeurs le secteur peut nourrir), Engagement (ce que le
-  fondateur peut vraiment y mettre), Vous (les clients achètent aussi la
-  personne) et Prix (abordable pour le client, rentable pour le vendeur).
-  Chacun note l'idée, nomme ce qui la tuerait et vote : go, go si, ou non.
-  À utiliser quand l'utilisateur dit « teste mon idée de business », « est-ce
-  que c'est un bon business », « challenge mon projet », « qu'est-ce qui peut
-  faire échouer mon idée », « pressure-test this idea », ou démarre le pack
-  strategy sur une nouvelle idée.
-argument-hint: "<l'idée de business, ou vide pour reprendre la conversation>"
+  Your board of directors. Puts a business idea in front of four members, each
+  a sub-agent applying one lens: Market (how many sellers a sector can feed),
+  Commitment (what the founder can really put into it), You (customers also buy
+  the person) and Price (affordable for the customer, profitable for the
+  seller). Each member scores the idea, names what would kill it and votes go,
+  go if, or pass. Use when the user says "test my business idea",
+  "pressure-test this", "is this a good business", "what could kill this
+  idea", "sanity check my project", or starts the strategy pack on a new idea.
+argument-hint: "<the business idea, or leave blank to use the conversation>"
 ---
 
 # strategy-board
 
-La première réunion. Avant de créer un site ou de signer un bail, quatre
-membres du conseil attaquent l'idée, chacun sous un angle différent, et votent.
+The first meeting. Before anyone builds a website or signs a lease, four board
+members take the idea apart, each from a different angle, and vote.
 
-Ce que l'utilisateur a écrit après `/strategy-board` : `$ARGUMENTS`. Si c'est
-vide, reprendre l'idée de la conversation. Répondre dans la langue de
-l'utilisateur.
+What the user typed after `/strategy-board`: `$ARGUMENTS`. If that is blank,
+take the idea from the conversation. Answer in the user's language.
 
-## La règle des quatre angles
+## The rule about the four lenses
 
-Les membres du conseil sont des angles d'analyse, pas des personnes. Écrire
-« l'angle Marché », jamais « untel dirait que ». Ne citer aucun créateur et ne
-lui prêter aucun avis. Si l'utilisateur demande d'où vient la méthode,
-renvoyer à la section Attribution du README.
+The board members are lenses, not people. Write "the Market lens", never "so
+and so would say". Do not quote any creator or claim anyone's endorsement. If
+the user asks where the method comes from, point to the Fine print in the
+README.
 
-## Étape 0 : la fiche de l'idée
+## Step 0: the idea file
 
-Tous les skills du pack lisent `strategy/idea.md` dans le projet de
-l'utilisateur. S'il n'existe pas, l'écrire à partir de la conversation :
-
-```markdown
-# <nom du business, ou nom provisoire>
-
-- Ce que c'est : une phrase.
-- Pour qui : le client visé, aussi précis que possible.
-- Ce qui est vendu, à quel prix : le produit principal et son prix.
-- Ce que ça coûte : coût pour produire et livrer une unité, charges du mois.
-- Où et comment : ville ou en ligne, comment le client arrive, la livraison.
-- Budget et contraintes : argent, temps, compétences, décisions déjà prises.
-```
-
-S'il manque le client, le produit, le prix ou le coût, les demander (trois
-questions au plus, en un seul message), puis écrire la fiche. Un coût inconnu
-se note « inconnu ». Ne jamais inventer un budget, une taille de marché ou un
-concurrent.
-
-## Étape 1 : le dossier
-
-Écrire `strategy/board/brief.md` : la fiche, plus tout ce qu'un inconnu devrait
-savoir (monnaie, économie informelle, qui achète vraiment). **Les sous-agents
-ne voient pas la conversation** : le dossier doit se suffire à lui-même. N'y
-mettre aucun avis personnel sur l'idée.
-
-## Étape 2 : la réunion
-
-Lancer quatre sous-agents en UN seul message (outil Agent, `subagent_type:
-general-purpose`, un par membre), chacun avec cette consigne : `Lis
-strategy/board/brief.md et le fichier lenses.md (chemin ci-dessous), applique
-UNIQUEMENT l'angle <angle>, et écris ton mémo dans strategy/board/<angle>.md.`
-Le fichier est `${CLAUDE_SKILL_DIR}/lenses.md` ; si ce chemin n'est pas
-remplacé, utiliser le dossier de base affiché pour ce skill.
-
-Sans sous-agents (simple conversation), rédiger les quatre mémos l'un après
-l'autre, sans adoucir un mémo à cause du précédent. Le dire à l'utilisateur :
-les avis sont alors moins indépendants.
-
-Chaque mémo suit cette forme :
+Every skill in the pack reads `strategy/idea.md` in the user's project. If it
+does not exist, write it from the conversation:
 
 ```markdown
-# Angle <angle>
-Note : <1-10> | Vote : GO / GO SI / NON
-## Ce qui est solide
-## Ce qui tuerait l'idée (3 points, le plus dangereux d'abord)
-## Les questions que je poserais au fondateur
-## Si GO SI : les conditions
+# <business name, or a working name>
+
+- What it is: one sentence.
+- Who it is for: the target customer, as specific as possible.
+- What it sells, at what price: the core product and its price.
+- What it costs: cost to make and deliver one unit, monthly fixed costs.
+- Where and how: city or online, how customers find it, how it is delivered.
+- Budget and constraints: money, time, skills, anything already decided.
 ```
 
-## Étape 3 : la synthèse
+If the customer, the product, the price or the cost is missing, ask for those
+(at most three questions in one message), then write the file. An unknown cost
+is written as "unknown". Never invent a budget, a market size or a competitor.
 
-Lire les quatre mémos et écrire `strategy/board.md` :
+## Step 1: brief the board
 
-1. Le vote (par exemple « 3 go si, 1 non ») et la note moyenne.
-2. Les risques soulevés par plusieurs membres, en premier.
-3. Toutes les conditions, fusionnées en liste à cocher, avec le skill qui
-   traite chacune.
-4. Un paragraphe : la version la plus forte de ce business. Si elle diffère de
-   l'idée présentée, le dire clairement.
+Write `strategy/board/brief.md`: the idea file plus anything a stranger would
+need (currency, informal economy, who the real buyers are). **Sub-agents cannot
+see this conversation**, so the brief must stand on its own. Keep your own
+opinion of the idea out of it.
 
-Garder les désaccords : un conseil toujours unanime n'a pas fait son travail.
+## Step 2: convene
 
-## Règles
+Launch four sub-agents in ONE message (Agent tool, `subagent_type:
+general-purpose`, one per member), each told: `Read strategy/board/brief.md
+and lenses.md (path below), apply ONLY the <lens> lens, and write your memo to
+strategy/board/<lens>.md.` The lens file is `${CLAUDE_SKILL_DIR}/lenses.md`; if
+that path is not expanded, use the base directory printed for this skill.
 
-- Noter le business ET l'adéquation avec le fondateur.
-- Aucun fait inventé. Un chiffre que personne n'a (taille du marché, coût
-  d'acquisition, nombre de concurrents) devient une question ouverte.
-- **Pas de GO sans marge connue.** Si le coût d'une unité est inconnu ou
-  dépasse le prix, le vote de l'angle Prix est au mieux GO SI.
-- Un NON est un résultat, pas un échec. Le dire simplement.
-- Le contexte local est le terrain, pas un handicap : commandes WhatsApp,
-  mobile money, étals de marché et TikTok sont de vrais canaux.
+Without sub-agents (a plain chat), write the four memos one after the other and
+do not soften one because of the previous. Tell the user the views are then
+less independent.
 
-## Résultat
+Each memo, in this shape:
 
-`strategy/idea.md`, `strategy/board/` (dossier et quatre mémos) et
-`strategy/board.md`. Donner le vote en une ligne, puis proposer la suite :
-`/strategy-market` pour le secteur, `/strategy-commitment` pour le fondateur
-ou `/strategy-offer` pour l'offre et la marge.
+```markdown
+# <Lens> lens
+Score: <1-10> | Vote: GO / GO IF / PASS
+## What is strong
+## What would kill it (the top 3, most dangerous first)
+## The questions I would ask the founder
+## If GO IF: the conditions
+```
+
+## Step 3: the chair's summary
+
+Read the four memos and write `strategy/board.md`:
+
+1. The vote, e.g. "3 go if, 1 pass", and the average score.
+2. The risks more than one member raised: these go first.
+3. Every condition, merged into a checklist, with the skill that handles each.
+4. One paragraph: the strongest version of this business. If it differs from
+   what the user pitched, say so plainly.
+
+Keep the disagreements. A board that agrees on everything was not doing its
+job.
+
+## Rules
+
+- Score the business AND the founder's fit for it.
+- No made-up facts. A number nobody has yet (market size, acquisition cost,
+  competitor count) becomes an open question.
+- **No GO without a known margin.** If the cost of one unit is unknown or above
+  the price, the Price lens votes GO IF at best.
+- A PASS is a result, not a failure. Say it plainly.
+- Local context is the terrain, not a handicap: WhatsApp orders, mobile money,
+  market stalls and TikTok are real channels.
+
+## Output
+
+`strategy/idea.md`, `strategy/board/` (brief and four memos) and
+`strategy/board.md`. Give the vote in one line, then suggest the next step:
+`/strategy-market` for the sector, `/strategy-commitment` for the founder, or
+`/strategy-offer` for the offer and its margin.
 
 ```
 board -> market -> commitment -> offer -> image -> content -> deal
 ```
 
-Chaque skill marche aussi seul et lit ce qui existe déjà dans `strategy/`.
+Every skill also runs on its own and reads whatever is already in `strategy/`.

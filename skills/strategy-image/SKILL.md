@@ -1,83 +1,80 @@
 ---
 name: strategy-image
 description: >-
-  Compare les clients qui achètent vraiment à ceux que l'image du business
-  prétend servir, repère un positionnement trop luxueux pour les clients à
-  portée et propose le plus petit ajustement utile. À utiliser quand
-  l'utilisateur dit « qui est mon vrai client », « mon image ne colle pas »,
-  « est-ce que je dois faire plus premium », « pourquoi les gens aisés
-  n'achètent pas chez moi », « audit my image », ou veut confronter les angles
-  Prix et Vous du conseil à la réalité.
-argument-hint: "<le business et son image actuelle>"
+  Your image auditor. Compares the customers who really buy with the ones the
+  brand claims to serve, catches positioning too luxurious for the customers
+  within reach, and proposes the smallest useful fix. Use when the user says
+  "who is my real customer", "my branding is off", "should I look more
+  premium", "why don't rich people buy from me", "audit my image", or wants the
+  board's Price and You lenses checked against reality.
+argument-hint: "<the business and its current image>"
 ---
 
 # strategy-image
 
-Le piège du luxe hors de portée : un produit de grande qualité, donc cher, que
-personne autour de vous ne peut acheter. Ceux qui vous voient ne peuvent pas payer, et ceux qui
-peuvent payer ne vous voient pas.
+The out-of-reach luxury trap: a high-quality, therefore expensive, product that
+nobody around you can buy. The people who see you cannot pay, and the people
+who can pay do not see you.
 
-Ce que l'utilisateur a écrit après `/strategy-image` : `$ARGUMENTS`. Si c'est
-vide, lire `strategy/idea.md` et `strategy/offer.md` s'il existe. Répondre dans
-la langue de l'utilisateur.
+What the user typed after `/strategy-image`: `$ARGUMENTS`. If blank, read
+`strategy/idea.md`, and `strategy/offer.md` if it exists. Answer in the user's
+language.
 
-## L'audit
+## The audit
 
-### 1. Tracer les deux cercles
+### 1. Draw the two circles
 
-- **Cercle A, les vrais acheteurs** (actuels ou à portée) : revenus,
-  habitudes, lieux d'achat, dépenses actuelles pour ce besoin.
-- **Cercle B, les clients que l'image vise** : ceux que suggèrent le visuel,
-  le prix, le lieu et le ton.
+- **Circle A, the real buyers** (current or within reach): income, habits,
+  where they shop, what they already spend on this need.
+- **Circle B, the customers the image targets**: those suggested by the visuals,
+  the price, the place and the tone.
 
-L'audit mesure la distance entre A et B. Un peu, c'est de l'ambition ; trop,
-c'est le piège.
+The audit measures the distance between A and B. A little is ambition; too much
+is the trap.
 
-### 2. Les cinq vérifications
+### 2. Run the five checks
 
-1. **Prix et portefeuille.** Le prix rentre-t-il dans ce que le cercle A
-   dépense déjà ?
-2. **Lieu et habitudes.** Le business est-il là où le cercle A va déjà, en
-   ville comme en ligne ?
-3. **Ton et identité.** Parle-t-il comme ses clients ? Un ton trop formel ou
-   une marque en anglais sur un marché francophone peut dire « pas pour vous ».
-4. **La porte d'entrée.** Existe-t-il un petit premier achat (petit format,
-   essai) ?
-5. **Être connu avant d'être premier.** Au début, mieux vaut être le quinzième
-   vendeur que l'on connaît que le premier que personne ne peut acheter.
+1. **Price and wallet.** Does the price fit what Circle A already spends?
+2. **Place and habits.** Is the business where Circle A already goes, in town
+   and online?
+3. **Tone and identity.** Does it talk like its customers? A stiff tone, or an
+   English-first brand in a French-speaking market, can say "not for you".
+4. **The entry door.** Is there a small first purchase (small size, trial)?
+5. **Known before first.** Early on, better the fifteenth seller people know
+   than the first one nobody can buy from.
 
-### 3. L'ajustement
+### 3. The fix
 
-Proposer le plus petit changement utile, pas une refonte :
+Propose the smallest useful change, not a rebrand:
 
-- Ajouter un produit d'entrée au prix du cercle A, **après avoir vérifié sa
-  marge** avec `/strategy-offer`.
-- Amener l'offre dans les canaux du cercle A : marché, WhatsApp, TikTok.
-- Réécrire le premier message avec ses mots et ses références.
-- Garder la gamme premium si elle se finance elle-même.
+- Add an entry product at Circle A's price, **after checking its margin** with
+  `/strategy-offer`.
+- Bring the offer into Circle A's channels: market, WhatsApp, TikTok.
+- Rewrite the first message in their words and references.
+- Keep the premium line if it pays for itself.
 
-Si le fondateur a déjà accès au cercle B (carnet d'adresses, lieux fréquentés),
-l'autre solution est d'assumer le haut de gamme et de s'adresser à lui seul.
-Présenter les deux. Et si des années d'essais n'ont presque rien vendu, poser
-la question d'un autre produit.
+If the founder already has access to Circle B (contacts, places they go), the
+other option is to own the high end and speak only to them. Present both. And
+if years of trying have sold almost nothing, raise the question of a different
+product.
 
-## Résultat
+## Output
 
-Écrire `strategy/image.md` :
+Write `strategy/image.md`:
 
 ```markdown
-# Audit d'image : <business>
-## Cercle A (vrais acheteurs) et cercle B (image visée)
-## Les cinq vérifications, avec les raisons
-## L'écart, nommé clairement
-## Le plus petit ajustement (un ou deux gestes)
-## Ce qui reste premium, et pourquoi
+# Image audit: <business>
+## Circle A (real buyers) and Circle B (claimed image)
+## The five checks, with reasons
+## The gap, named plainly
+## The smallest fix (one or two moves)
+## What stays premium, and why
 ```
 
-## Règles
+## Rules
 
-- Le premium n'est pas l'ennemi ; le premium hors de portée, si.
-- « Nos clients sont différents » se prouve par des ventes.
-- Dire ce qui vient de l'utilisateur et ce qui est supposé.
-- Prix et marge relèvent de `/strategy-offer`, canal et ton de
-  `/strategy-content` : y renvoyer sans répéter.
+- Premium is not the enemy; out-of-reach premium is.
+- "Our customers are different" is proven by sales.
+- Say what comes from the user and what is assumed.
+- Price and margin belong to `/strategy-offer`, channel and tone to
+  `/strategy-content`: point there, do not repeat.

@@ -1,129 +1,124 @@
 ---
 name: strategy-offer
 description: >-
-  Transforme un produit ou un service en offre facile à accepter et rentable :
-  problème récurrent, lot compté, prix de référence honnête, abonnement ou
-  carnet prépayé, puis calcul de la marge et du seuil de rentabilité. À
-  utiliser quand l'utilisateur dit « quel prix je dois mettre », « comment
-  présenter mon offre », « crée un abonnement », « fais-moi un pack »,
-  « pourquoi personne n'achète », « est-ce que je gagne de l'argent à ce
-  prix », « design my offer », ou veut transformer l'angle Prix du conseil en
-  offre concrète.
-argument-hint: "<le produit ou le service à présenter>"
+  Your offer designer. Turns a product or service into an offer that is easy to
+  accept and profitable: the recurring pain, a counted bundle, an honest
+  reference price, a subscription or prepaid pack, then the margin and the
+  break-even. Use when the user says "what price should I charge", "how should
+  I package this", "design my offer", "make a subscription", "bundle my
+  products", "why won't anyone buy my thing", "am I making money at this
+  price", or wants the board's Price lens turned into a concrete offer.
+argument-hint: "<the product or service to package>"
 ---
 
 # strategy-offer
 
-Le conseil dit s'il faut lancer ; ce skill construit ce qu'on lance. Une offre
-doit être facile à accepter pour le client ET laisser de l'argent au vendeur.
+The board says whether to launch; this skill builds what you launch with. An
+offer must be easy for the customer to accept AND leave money for the seller.
 
-Ce que l'utilisateur a écrit après `/strategy-offer` : `$ARGUMENTS`. Si c'est
-vide, lire `strategy/idea.md`, puis `strategy/board.md` et `strategy/market.md`
-s'ils existent. Répondre dans la langue de l'utilisateur.
+What the user typed after `/strategy-offer`: `$ARGUMENTS`. If blank, read
+`strategy/idea.md`, then `strategy/board.md` and `strategy/market.md` if they
+exist. Answer in the user's language.
 
-## La méthode
+## The method
 
-### 1. Nommer le problème récurrent, pas le produit
+### 1. Name the recurring pain, not the product
 
-Le client d'un pressing n'achète pas des vêtements lavés, il récupère ses
-dimanches. Trouver ce que le produit enlève (temps, effort, inquiétude) ou
-apporte (allure, accès) et en faire le titre de l'offre. Si l'utilisateur ne
-décrit que le produit, demander ce que le client y gagne.
+A laundry customer does not buy washed clothes, they buy back their Sundays.
+Find what the product removes (time, effort, worry) or brings (looks, access)
+and make that the headline. If the user can only describe the product, ask what
+the customer gets out of it.
 
-### 2. Calculer le coût d'une unité
+### 2. Work out the cost of one unit
 
-Avant tout prix. Additionner matière, main-d'œuvre (y compris le temps du
-fondateur), emballage, livraison, frais de mobile money, commissions et
-pertes. Un coût inconnu se demande ou s'estime avec l'utilisateur, jamais en
-silence.
+Before any price. Add up materials, labor (including the founder's time),
+packaging, delivery, mobile money fees, commissions and losses. An unknown cost
+is asked for or estimated with the user, never silently.
 
-### 3. Regrouper en un lot compté
+### 3. Bundle into a counted pack
 
-Un service vendu à la pièce se négocie sans fin. Un lot au total fixe se
-comprend d'un coup, rend le volume prévisible et évite de renégocier chaque
-pièce.
+A service sold by the piece gets negotiated forever. A pack with a fixed total
+is understood at a glance, makes volume predictable and ends the haggling over
+each item.
 
-Exemple inventé, à remplacer par les vrais chiffres :
+An invented example, to replace with real numbers:
 
-| | À la pièce | Lot de 20 |
-|---|---|---|
-| Prix client | 500 | 8 000 (400 la pièce) |
-| Coût pour le vendeur | 250 | 5 000 |
-| Reste au vendeur | 250 | 3 000 (150 la pièce) |
+| | By the piece | Pack of 20 |
+| --- | --- | --- |
+| Customer price | 500 | 8,000 (400 each) |
+| Cost to the seller | 250 | 5,000 |
+| Left for the seller | 250 | 3,000 (150 each) |
 
-Le client économise 2 000 et le vendeur gagne encore 3 000 par lot. À 4 000 le
-lot, il perdrait 1 000 à chaque vente : plus il vendrait, plus il perdrait.
+The customer saves 2,000 and the seller still makes 3,000 per pack. At 4,000 a
+pack, the seller would lose 1,000 on every sale: the more they sold, the more
+they would lose.
 
-### 4. Ajouter un abonnement si le besoin revient
+### 4. Add a subscription if the need comes back
 
-Lavage hebdomadaire, livraison mensuelle, trajet quotidien : proposer un
-abonnement ou un carnet prépayé. Fixer un plafond clair et dire **avant
-l'achat** si le reste est perdu ou reporté. Calculer la marge en supposant que
-le client utilise tout : un abonnement rentable seulement si les clients
-l'oublient est fragile.
+Weekly laundry, monthly delivery, daily commute: offer a subscription or a
+prepaid pack. Set a clear cap and say **before the purchase** whether unused
+items are lost or carried over. Work out the margin assuming the customer uses
+everything: a subscription that only pays when customers forget it is fragile.
 
-Deux ajouts qui coûtent peu quand ils sont groupés : la collecte et la
-livraison à jour fixe contre un petit supplément, et un service voisin confié à
-un partenaire.
+Two extras that cost little once grouped: pickup and delivery on a fixed day
+for a small supplement, and a related service handled by a partner.
 
-### 5. Montrer un prix de référence honnête
+### 5. Show an honest reference price
 
-Afficher le prix à la pièce réellement pratiqué, puis celui du lot. L'économie
-affichée doit être vraie. Ne jamais gonfler le prix de référence ni inventer
-une promotion : dans un quartier ou un groupe WhatsApp, cela se sait vite.
+Show the by-the-piece price really charged, then the pack price. The saving must
+be real. Never inflate the reference price or invent a promotion: in a
+neighborhood or a WhatsApp group, word gets around.
 
-### 6. Vérifier la marge et le seuil de rentabilité
+### 6. Check the margin and the break-even
 
 ```
-marge par lot        = prix du lot - coût du lot
-lots pour l'équilibre = charges fixes du mois / marge par lot (arrondi au-dessus)
+margin per pack     = pack price - pack cost
+packs to break even = monthly fixed costs / margin per pack (rounded up)
 ```
 
-Avec 60 000 de charges fixes et 3 000 de marge, il faut 20 lots par mois.
-Faire le calcul avec du code si un outil le permet, sinon le poser ligne par
-ligne. Puis vérifier :
+With 60,000 in fixed costs and a margin of 3,000, that is 20 packs a month. Run
+the numbers in code if a tool allows it, otherwise lay them out line by line.
+Then check:
 
-- La marge est-elle positive ? Sinon, l'offre ne sort pas.
-- Ce nombre de ventes est-il réaliste (voir `strategy/market.md`) et faisable
-  dans les heures disponibles (voir `strategy/commitment.md`) ?
-- Que devient la marge si les coûts montent de 20 % ?
+- Is the margin positive? If not, the offer does not ship.
+- Is that number of sales realistic (`strategy/market.md`) and doable in the
+  hours available (`strategy/commitment.md`)?
+- What happens to the margin if costs rise 20%?
 
-### 7. Vérifier que le client peut payer
+### 7. Check the customer can pay
 
-Le prix doit rentrer dans ce que le client dépense déjà pour ce besoin. Si le
-prix abordable est sous le coût, ne pas vendre à perte : réduire le lot,
-baisser le coût, changer de client, ou renoncer. Le dire clairement.
+The price must fit what the customer already spends on this need. If the
+affordable price is below cost, do not sell at a loss: shrink the pack, cut the
+cost, change customer, or drop it. Say so plainly.
 
-## Résultat
+## Output
 
-Écrire `strategy/offer.md` :
+Write `strategy/offer.md`:
 
 ```markdown
-# L'offre : <nom>
-## Le problème récurrent (une phrase, dans les mots du client)
-## Le lot (unité comptée, prix total, prix de référence)
-## La formule (achat unique / abonnement / carnet ; plafond et report)
-## Les chiffres (coût, marge, charges fixes, seuil de rentabilité, hypothèses)
-## Pour qui, précisément
-## Les 30 premiers jours : comment arrivent les premiers clients
-## Ce qui ferait échouer cette offre
+# The offer: <name>
+## The recurring pain (one sentence, in the customer's words)
+## The pack (counted unit, total price, reference price)
+## The mechanic (one-time / subscription / prepaid; cap and carry-over)
+## The numbers (cost, margin, fixed costs, break-even, assumptions)
+## Who it is for, precisely
+## The first 30 days: how the first customers get in
+## What would make this offer fail
 ```
 
-Pour les 30 premiers jours, préférer la **prévente limitée** : annoncer une
-date, prendre par exemple 10 commandes réservées d'avance, livrer, puis passer
-à 20 et ajouter un jour. On produit ce qui est déjà vendu. Quand le produit
-s'y prête, laisser les premiers clients le composer : leurs choix répétés
-deviennent la gamme.
+For the first 30 days, prefer a **limited pre-sale**: announce a date, take for
+example 10 orders reserved in advance, deliver, then move to 20 and add a day.
+You produce what is already sold. When the product allows it, let the first
+customers compose it: the choices they repeat become the range.
 
-Donner ensuite l'offre en un paragraphe que l'utilisateur peut dire à voix
-haute, avec la marge et le seuil de rentabilité en une ligne à part.
+Then give the offer in one paragraph the user could say out loud, with the
+margin and the break-even on a separate line.
 
-## Règles
+## Rules
 
-- Une seule offre, déclinée en trois tailles au plus (petite, moyenne,
-  grande). Chaque taille a sa propre marge positive.
-- Un prix a deux bornes : le coût en bas, le portefeuille du client en haut.
-- Sans coût connu, l'offre reste un **brouillon** et le document le dit.
-- Une vente à perte volontaire (échantillon, premier achat) a un budget et une
-  date de fin.
-- Pour un service ou un produit numérique, le temps passé est un coût.
+- One offer, in at most three sizes (small, medium, large), each with its own
+  positive margin.
+- A price has two limits: the cost below, the customer's wallet above.
+- With no known cost, the offer stays a **draft** and the document says so.
+- A deliberate loss (a sample, a first purchase) has a budget and an end date.
+- For a service or a digital product, time spent is a cost.

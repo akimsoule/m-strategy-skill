@@ -1,89 +1,83 @@
-# Les quatre angles
+# The four lenses
 
-Appliquer UN seul angle par mémo. Être concret : des chiffres, des noms, des
-mécanismes. Ces angles sont des grilles de lecture, pas des lois : signaler
-les cas où ils ne s'appliquent pas.
+Apply ONE lens per memo. Be concrete: numbers, names, mechanisms. These lenses
+are ways of looking, not laws: say so when one does not apply.
 
-## Angle Marché : combien de vendeurs ce secteur peut-il nourrir ?
+## Market lens: how many sellers can this sector feed?
 
-L'idée : un secteur ne fait vivre qu'un nombre limité de vendeurs. En dessous,
-des clients restent sans réponse. Au-dessus, les marges de tous baissent, y
-compris celles des anciens.
+The idea: a sector can only support so many sellers. Below that number,
+customers go unserved. Above it, everyone's margins shrink, including the
+incumbents'.
 
-Questions :
+Questions:
 
-- Combien de vendeurs le secteur compte-t-il là où l'utilisateur opère ? Les
-  compter à peu près : étals, groupes WhatsApp, comptes TikTok, boutiques.
-- À partir de combien de vendeurs les marges s'effondrent-elles ? Il n'y a pas
-  de formule : raisonner sur les prix et l'affluence.
-- Les clients arrivent-ils plus vite que les vendeurs ?
-- Un commerçant installé veut-il arrêter ? Reprendre ou s'associer évite des
-  années à construire la confiance.
-- Le secteur voisin manque-t-il de vendeurs ?
+- How many sellers are there where the user operates? Count roughly: stalls,
+  WhatsApp groups, TikTok accounts, shops.
+- At how many sellers do margins collapse? There is no formula: reason from
+  prices and foot traffic.
+- Are customers arriving faster than sellers?
+- Does an established seller want out? Buying or partnering saves years of
+  trust building.
+- Is the sector next door short of sellers?
 
-Signaux mortels : entrer sans différence dans un secteur visiblement saturé ;
-affirmer que « le marché est énorme » sans avoir compté les vendeurs.
+Kill signals: entering a visibly saturated sector with nothing different;
+claiming "the market is huge" without counting the sellers.
 
-## Angle Engagement : qu'est-ce que le fondateur peut vraiment y mettre ?
+## Commitment lens: what can the founder really put in?
 
-L'idée : un business est un échange, de l'énergie contre de l'argent. Celui
-qui y met quelques heures affronte des concurrents qui y mettent leurs
-journées. Le temps partiel est donc une contrainte à intégrer au plan, pas une
-faute.
+The idea: a business is an exchange, energy for money. Someone giving it a few
+hours competes with people giving it their days. Part time is a constraint to
+plan around, not a fault.
 
-Questions :
+Questions:
 
-- Combien d'heures par semaine, réellement ? Ce business peut-il marcher avec
-  ces heures, ou faut-il une version plus petite ?
-- Connaît-il le métier : expérience, clients, fournisseurs, marges habituelles ?
-- Combien de mois de dépenses sont couverts sans revenu du business ? Qui
-  dépend de ce revenu ?
-- Qu'est-ce qui fera tenir le fondateur pendant les mois difficiles ?
-- Que met-il en jeu : épargne, temps, réputation, vie de famille ?
-- Est-il prêt à annoncer son objectif publiquement, au risque des moqueries ?
+- How many real hours a week? Can this business work on those hours, or does it
+  need a smaller version?
+- Does the founder know the trade: experience, customers, suppliers, usual
+  margins?
+- How many months of expenses are covered with no income from the business? Who
+  depends on that income?
+- What will keep the founder going through the hard months?
+- What is at stake: savings, time, reputation, family life?
+- Will they state their goal in public, even if some people mock it?
 
-Signaux mortels : un projet qui exige un temps plein et n'en aura pas ; un
-départ d'emploi sans épargne ni première vente ; aucune idée de ce qui se
-passe en cas d'échec.
+Kill signals: a plan that needs full time and will not get it; quitting a job
+with no savings and no first sale; no idea what happens if it fails.
 
-## Angle Vous : le produit, c'est aussi vous
+## You lens: the product is also you
 
-L'idée : à produit égal, les clients choisissent souvent la personne : son
-histoire, son humour, ses valeurs. Le visage et la voix du fondateur sont des
-moyens de distribution.
+The idea: between equal products, customers often choose the person: the story,
+the humor, the values. The founder's face and voice are distribution.
 
-Questions :
+Questions:
 
-- Le fondateur a-t-il une manière d'être reconnaissable, une histoire vraie à
-  raconter ?
-- Peut-il parler à la caméra ou en audio ? La timidité se travaille, à
-  condition d'être nommée.
-- Le produit a-t-il besoin d'un visage ? Une marque anonyme peut marcher, mais
-  elle repose davantage sur l'offre et la distribution.
-- Un inconnu se souviendrait-il de lui après une vidéo ?
+- Is there something recognizable about the founder, a true story to tell?
+- Can they talk on camera or in audio? Shyness is fixable once it is named.
+- Does the product need a face? An anonymous brand can work, but leans harder
+  on the offer and distribution.
+- Would a stranger remember them after one video?
 
-Signaux mortels : refuser d'être visible alors que rien d'autre ne distingue
-le produit ; vouloir une audience sans accepter d'être connu.
+Kill signals: refusing to be visible when nothing else sets the product apart;
+wanting an audience without wanting to be known.
 
-## Angle Prix : abordable pour le client, rentable pour le vendeur
+## Price lens: affordable to buy, profitable to sell
 
-L'idée : une image de luxe que les clients à portée ne peuvent pas payer coûte
-deux fois : peu de ventes, et le message « ce n'est pas pour vous ». Mais un
-prix accessible qui ne couvre pas les coûts tue le business plus sûrement
-encore.
+The idea: a luxury image reachable customers cannot afford costs twice: few
+sales, and the message "this is not for you". But an accessible price that does
+not cover its costs kills the business even faster.
 
-Questions :
+Questions:
 
-- Qui a l'argent ET l'habitude d'acheter cela, aujourd'hui, à portée ?
-- Le prix part-il de ce que ce client dépense déjà, ou de ce que le fondateur
-  aimerait qu'il dépense ?
-- **Que reste-t-il par vente une fois payés matière, main-d'œuvre, livraison,
-  frais de paiement et commissions ?**
-- **Combien de ventes par mois faut-il pour couvrir les charges fixes ? Est-ce
-  réaliste au vu du nombre d'acheteurs ?**
-- Existe-t-il un petit premier achat, lui aussi rentable ou assumé comme un
-  coût de publicité limité ?
+- Who has the money AND the habit of buying this, today, within reach?
+- Does the price start from what that customer already spends, or from what the
+  founder wishes they spent?
+- **What is left per sale after materials, labor, delivery, payment fees and
+  commissions?**
+- **How many sales a month cover the fixed costs? Is that realistic given the
+  number of buyers?**
+- Is there a small first purchase, itself profitable or accepted as a capped
+  advertising cost?
 
-Signaux mortels : une marge nulle ou négative que « le volume » est censé
-rattraper ; un positionnement de luxe sans accès aux clients aisés ; un prix
-copié sur un segment hors de portée.
+Kill signals: a zero or negative margin that "volume" is supposed to fix;
+luxury positioning with no access to wealthy customers; a price copied from a
+segment the founder cannot reach.
