@@ -19,7 +19,7 @@ Free, MIT, no signup, no API key, nothing to connect.
 Paste this repo link into Claude and say `install skill`:
 
 ```
-https://github.com/<you>/m-strategy-skill
+https://github.com/akimsoule/m-strategy-skill
 
 install skill
 ```
@@ -27,7 +27,7 @@ install skill
 Or as a plugin, in Claude Code:
 
 ```
-/plugin marketplace add <you>/m-strategy-skill
+/plugin marketplace add akimsoule/m-strategy-skill
 /plugin install m-strategy-skill@m-strategy-skill
 ```
 
@@ -36,7 +36,7 @@ as `/m-strategy-skill:strategy-board` and so on. Copy the folders instead if
 you want plain `/strategy-board`:
 
 ```bash
-git clone https://github.com/<you>/m-strategy-skill.git
+git clone https://github.com/akimsoule/m-strategy-skill.git
 cp -r m-strategy-skill/skills/strategy-* ~/.claude/skills/
 ```
 
