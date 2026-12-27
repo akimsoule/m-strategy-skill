@@ -1,93 +1,87 @@
 ---
 name: strategy-market
 description: >-
-  Sector-capacity analysis in the style of @mister_strategies' "plan
-  anti-déficit": estimates how many sellers a market can absorb before
-  everyone starves, spots saturation, finds succession and buyout openings,
-  and maps adjacent sectors where demand exceeds supply. Use when the user
-  says "is this market saturated", "how many competitors can this handle",
-  "should I enter this sector", "find a gap in my market", "market size for
-  my business", or wants the Market lens of the strategy board answered in
-  depth.
-argument-hint: "<the sector or business idea to analyze>"
+  Analyse la capacité d'un secteur : combien de vendeurs il peut nourrir avant
+  que les marges ne s'effondrent, s'il est saturé, et où sont les ouvertures
+  (reprise d'un commerce, vraie nouveauté, secteur voisin moins encombré). À
+  utiliser quand l'utilisateur dit « est-ce que ce marché est saturé », « il y
+  a trop de concurrents », « est-ce que je peux me lancer dans ce secteur »,
+  « trouve un créneau », « is this market saturated », ou veut approfondir
+  l'angle Marché du conseil.
+argument-hint: "<le secteur ou l'idée à analyser>"
 ---
 
 # strategy-market
 
-The board's Market lens, taken alone and taken seriously. The question is
-never "how big is the market" — it is "how many sellers can this market feed
-before they start eating each other".
+L'angle Marché du conseil, approfondi. La question n'est pas « quelle est la
+taille du marché », mais « combien de vendeurs ce marché peut-il nourrir ».
 
-What the user typed after `/strategy-market`: `$ARGUMENTS`. If blank, read
-`strategy/idea.md` (create it first via `/strategy-board` Step 0 if missing).
+Ce que l'utilisateur a écrit après `/strategy-market` : `$ARGUMENTS`. Si c'est
+vide, lire `strategy/idea.md` (sinon le créer avec l'étape 0 de
+`/strategy-board`). Répondre dans la langue de l'utilisateur.
 
-## The method
+## La méthode
 
-### 1. Count the sellers, not the customers
+### 1. Compter les vendeurs, puis les acheteurs
 
-Estimate the number of actual sellers in the sector where the user operates:
-market stalls, WhatsApp sellers, TikTok shops, formal shops, informal
-producers. Rough is fine — an order of magnitude beats a fantasy TAM.
+Estimer les vendeurs réels là où l'utilisateur opère : étals, vendeurs
+WhatsApp, comptes TikTok, boutiques, producteurs informels. Un ordre de
+grandeur suffit. Estimer ensuite les personnes qui achètent vraiment dans ce
+secteur, pas la population.
 
-Then estimate the customer base that actually buys in this sector (not the
-population — the buyers). The ratio sellers/buyers tells you the pressure:
+- Peu de vendeurs pour beaucoup d'acheteurs : il y a de la place. Vérifier
+  aussi pourquoi personne ne l'a prise.
+- Équilibre : entrée possible avec une vraie différence.
+- Trop de vendeurs : les marges baissent déjà, un de plus aggrave la situation.
 
-- Far fewer sellers than buyers can feed: room to enter, possibly a gap.
-- Roughly matched: healthy; entry possible with differentiation.
-- More sellers than buyers can feed: dilution. Everyone's margins are already
-  shrinking; a new entrant makes it worse for themselves AND the incumbents.
+### 2. Estimer le seuil
 
-### 2. Find the magic number
+Combien de vendeurs avant que chacun vende trop peu pour vivre ?
 
-Reason about the sector's carrying capacity: how many sellers before prices
-collapse or volumes per seller fall below survival? Use observed prices,
-foot traffic, sell-through speed. There is no formula — argue it from what
-the user can see, and say what you assumed.
-
-### 3. Look for the three openings
-
-The method's favorite moves, in order of safety:
-
-1. **Succession.** An incumbent wants out — retiring, tired, broke, moving.
-   Buying their customer base, their spot, their supplier relationships
-   skips years of trust building. Ask the user: who in this sector looks
-   ready to sell?
-2. **Absorption.** A new entrant brings something genuinely new (a product
-   nobody sells, a service nobody offers). They get a window — months, maybe
-   a year or two — before they become part of the dilution problem. The
-   window closes; move fast or don't bother.
-3. **Adjacency.** The sector next door has too few players while yours has
-   too many. The arbitrage is moving people and skills, not cloning a
-   saturated business. (The canonical example from the method: too few
-   farmers, too many bankers — move the young toward the empty field.)
-
-### 4. Check the trend, not the snapshot
-
-Is the sector growing (new customers appearing faster than sellers) or
-stagnant? Growth creates room even in crowded sectors. A shrinking sector
-with many sellers is the worst combination — say so plainly.
-
-## Output
-
-Write `strategy/market.md`:
-
-```markdown
-# Market read: <sector>
-## Sellers vs buyers (your estimate, with assumptions)
-## The magic number (and why)
-## Verdict: room / crowded / saturated
-## The openings: succession / absorption / adjacency — with names if the user knows them
-## What would change this read
-## Open questions for /strategy-board or the user
+```
+ventes par vendeur = achats du secteur par mois / nombre de vendeurs
 ```
 
-## Rules
+Comparer ce résultat au nombre de ventes nécessaires pour couvrir les charges
+(voir `/strategy-offer`). Indiquer chaque hypothèse.
 
-- Every number is an estimate — label it as such and show the reasoning. A
-  wrong number with visible logic beats a precise fantasy.
-- "The market is huge" is not an answer. "There are ~40 sellers for ~2,000
-  weekly buyers at this price point" is.
-- If the user operates where formal data does not exist (informal markets,
-  WhatsApp commerce), counting by hand is the method — do it with the user,
-  ask them what they see.
-- End with a clear verdict. "It depends" without criteria is not a verdict.
+### 3. Chercher les trois ouvertures
+
+1. **La reprise.** Un commerçant veut arrêter : retraite, fatigue,
+   déménagement. Reprendre sa clientèle, son emplacement et ses fournisseurs
+   fait gagner des années. Vérifier avant ses comptes, ses dettes et la raison
+   du départ.
+2. **La nouveauté.** Un produit ou service que personne ne propose ouvre une
+   fenêtre, qui se referme quand les autres copient. Fixer d'avance une date :
+   si ça ne prend pas d'ici là, arrêter.
+3. **Le secteur voisin.** Il manque de vendeurs alors que le vôtre déborde.
+   Y déplacer ses compétences vaut souvent mieux que cloner un business saturé.
+
+### 4. Regarder la tendance
+
+Les clients arrivent-ils plus vite que les vendeurs ? La croissance crée de la
+place même dans un secteur encombré. Un secteur qui rétrécit avec beaucoup de
+vendeurs est la pire combinaison.
+
+## Résultat
+
+Écrire `strategy/market.md` :
+
+```markdown
+# Lecture du marché : <secteur>
+## Vendeurs et acheteurs (estimations et hypothèses)
+## Le seuil (et pourquoi)
+## Verdict : de la place / encombré / saturé
+## Les ouvertures : reprise / nouveauté / secteur voisin
+## Ce qui changerait cette lecture
+## Questions ouvertes
+```
+
+## Règles
+
+- Chaque chiffre est une estimation : le dire et montrer le raisonnement.
+- « Le marché est énorme » n'est pas une réponse. « Environ 40 vendeurs pour
+  2 000 acheteurs par semaine à ce prix » en est une.
+- Sans données officielles, compter à la main avec l'utilisateur : lui
+  demander ce qu'il voit, ou l'envoyer compter pendant une journée.
+- Finir par un verdict net. « Ça dépend » sans critères n'en est pas un.

@@ -1,100 +1,95 @@
 ---
 name: strategy-deal
 description: >-
-  Deal-structure innovation in the style of @mister_strategies' "distrac
-  électrique/stratégique": finds a powerful incumbent — utility, bank,
-  platform, government program, big retailer — whose billing, enforcement,
-  distribution or legitimacy can carry the user's product, and designs the
-  deal that lets them plug into those rails. Use when the user says "how do
-  I finance my customers", "partner with a big company", "get my product
-  distributed", "BNPL for my product", "sell through someone else's
-  channel", "creative deal structure", or has a product that needs
-  infrastructure they cannot build.
-argument-hint: "<the product or service that needs a powerful partner's rails>"
+  Trouve un acteur installé (banque, opérateur mobile money, distributeur,
+  employeur, école, programme public) dont la facturation, le crédit, la
+  distribution ou la crédibilité peut porter le produit, et conçoit un pilote
+  où les trois parties gagnent. À utiliser quand l'utilisateur dit « comment
+  financer mes clients », « m'associer avec une grande entreprise », « faire
+  distribuer mon produit », « paiement en plusieurs fois », « partner with a
+  big company », ou a un produit qui demande une infrastructure qu'il ne peut
+  pas construire.
+argument-hint: "<le produit qui a besoin d'un partenaire>"
 ---
 
 # strategy-deal
 
-The method's most creative move: instead of fighting incumbents, plug into
-them. The canonical example — solar panels for homes, financed by banks,
-repaid automatically through the electricity bill, with the utility
-collecting and reassigning the panels when someone defaults. The utility
-got cheaper energy, the bank got secured repayment, the homeowner got solar
-at near-zero upfront. Three wins, one deal structure.
+Au lieu d'affronter les acteurs installés, se brancher sur ce qu'ils possèdent
+déjà. L'exemple type : des panneaux solaires pour les foyers, financés par une
+banque et remboursés par petites sommes sur la facture d'électricité. Le foyer
+s'équipe avec peu d'avance, la banque passe par un circuit de paiement
+existant, et la compagnie garde ses clients. C'est un schéma pour réfléchir,
+pas un accord existant.
 
-What the user typed after `/strategy-deal`: `$ARGUMENTS`. If blank, read
-`strategy/idea.md`.
+Ce que l'utilisateur a écrit après `/strategy-deal` : `$ARGUMENTS`. Si c'est
+vide, lire `strategy/idea.md` et `strategy/offer.md` s'il existe. Répondre dans
+la langue de l'utilisateur.
 
-## The method
+## La méthode
 
-### 1. Name what the product needs that the user cannot build
+### 1. Nommer ce qui manque
 
-List the rails the business would need to own to scale: billing
-infrastructure, credit, collection/enforcement, distribution, trust,
-licensing, logistics. Most small businesses fail not on product but on
-missing rails. Be specific — "distribution" is vague; "the ability to
-reach 10,000 households monthly" is a rail.
+Facturation, crédit, recouvrement, distribution, confiance, licence,
+logistique. Être précis : « la distribution » est vague, « atteindre 10 000
+foyers par mois » ne l'est pas.
 
-### 2. Find who already owns those rails
+### 2. Trouver qui le possède déjà
 
-For each needed rail, ask: who in this market already owns it, and what do
-they want? The method's insight is that incumbents have problems the user's
-product can solve — the utility wants distributed generation and fewer
-defaulters; the bank wants secured lending; the platform wants content;
-the government wants employment and tax revenue. The deal exists where the
-user's product solves the incumbent's problem while the incumbent's rails
-solve the user's problem.
+Pour chaque besoin : qui l'a, et que cherche-t-il ? L'accord existe là où le
+produit résout le problème du partenaire pendant que le partenaire résout
+celui de l'utilisateur. Pistes : banques et microfinance, opérateurs mobile
+money, tontines et coopératives, grossistes et grandes boutiques, employeurs,
+écoles, mairies, ONG, communautés religieuses, entrepreneurs complémentaires.
 
-Brainstorm candidates concretely: the electricity/water company, banks and
-microfinance, mobile money operators, big retailers and wholesalers,
-employers and schools, municipalities, NGOs and development programs,
-churches and community organizations, other entrepreneurs with complementary
-products.
+### 3. Concevoir l'accord à trois gagnants
 
-### 3. Design the three-way win
+Pour chaque partenaire possible :
 
-For each candidate partner, write the deal so all three parties win
-plainly — user, incumbent, customer:
+- **Ce qu'il apporte** : facturation, crédit, rayon, crédibilité.
+- **Ce qu'il gagne** : un problème réglé, un revenu, un risque réduit.
+- **Ce qui peut mal tourner pour lui** : impayés, réputation, charge de
+  travail, et comment l'accord l'absorbe (pilote réduit, exposition plafonnée).
+- **Ce que risque le client** : coût total, conséquences d'un retard, sortie
+  possible.
 
-- **What the incumbent gives**: the rail (billing, credit, shelf space,
-  enforcement, legitimacy).
-- **What the incumbent gets**: their problem solved, a new revenue line, a
-  metric improved, risk reduced.
-- **What can go wrong for them**: defaults, reputation, operational
-  burden — and how the deal structure absorbs it (insurance, capped
-  exposure, pilot size).
+Chercher l'équivalent de « la facture » : un flux qui encaisse déjà
+régulièrement (recharge, salaire, cotisation, frais de scolarité).
 
-The solar example's elegance: the utility's bill IS the collection
-mechanism, so default risk is handled by disconnection, not by lawsuits.
-Ask: what is the user's equivalent of "the bill" — the existing flow that
-already collects money or enforces behavior?
+### 4. Vérifier que l'utilisateur y gagne
 
-### 4. Start as a pilot, not a partnership
+Refaire la marge de `/strategy-offer` avec la commission du partenaire, le
+délai de paiement et les impayés. Un partenaire qui paie à 60 jours peut vider
+la trésorerie d'une petite entreprise même si chaque vente est rentable.
 
-The method favors small, provable deals: one neighborhood, one batch of
-customers, one billing cycle. Incumbents say yes to pilots and fear
-partnerships. Define the pilot's success metric before approaching anyone.
+### 5. Commencer par un pilote
 
-## Output
+Un quartier, un lot de clients, un cycle de paiement. Aligner la mensualité sur
+ce que le client paie déjà, pour qu'il ne sente pas de charge en plus. Définir le critère de
+réussite avant d'approcher qui que ce soit.
 
-Write `strategy/deal.md`:
+## Résultat
+
+Écrire `strategy/deal.md` :
 
 ```markdown
-# Deal map: <product>
-## The rails needed (list)
-## Candidate incumbents (3-5, with what each owns and what they want)
-## The best deal structure (three-way win, written plainly)
-## The pilot: size, duration, success metric
-## The ask: the one sentence to pitch the incumbent
-## What kills this deal
+# Carte des accords : <produit>
+## Ce qui manque
+## Partenaires possibles (3 à 5 : ce qu'ils ont, ce qu'ils cherchent)
+## Le meilleur montage (trois gagnants)
+## Les chiffres pour l'utilisateur (marge, délai de paiement, impayés)
+## Le pilote : taille, durée, critère de réussite
+## La demande : la phrase à dire au partenaire
+## Ce qui tuerait cet accord
 ```
 
-## Rules
+## Règles
 
-- The deal must be win-win-win. A deal where the user wins and the
-  incumbent loses will be killed by the incumbent's next manager.
-- Do not pitch "partnership" vaguely. Pitch the pilot with the metric.
-- Formalize nothing yet — this skill designs the structure; contracts and
-  lawyers come after the incumbent says yes to the pilot.
-- If no incumbent makes sense, say so and explain why — sometimes the
-  answer is that the product must build its own rails first.
+- Si une partie perd, l'accord ne durera pas.
+- Ne pas demander « un partenariat » : proposer un pilote et son critère.
+- Ne pas faire d'une coupure d'eau, d'électricité ou de salaire le moyen de
+  pression en cas d'impayé. Prévoir report, reprise du matériel ou garantie.
+- Crédit, assurance et collecte d'argent sont souvent réglementés : faire
+  vérifier les règles locales et le contrat par un professionnel **avant**
+  d'encaisser le premier client du pilote.
+- Ne jamais affirmer qu'un partenaire est intéressé sans l'avoir vérifié.
+- Si aucun partenaire ne convient, le dire et expliquer pourquoi.

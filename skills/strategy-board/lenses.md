@@ -1,108 +1,89 @@
-# The four lenses
+# Les quatre angles
 
-Each lens is a distillation of recurring arguments from the public videos of
-`@mister_strategies`. Apply ONE lens per memo. Be concrete: name numbers,
-names, mechanisms. Generalities are worthless here.
+Appliquer UN seul angle par mémo. Être concret : des chiffres, des noms, des
+mécanismes. Ces angles sont des grilles de lecture, pas des lois : signaler
+les cas où ils ne s'appliquent pas.
 
-## Market lens — how many players can this sector absorb?
+## Angle Marché : combien de vendeurs ce secteur peut-il nourrir ?
 
-The core idea: every sector has an optimal number of sellers. Below it,
-customers go unserved. Above it, everyone starves — new entrants do not just
-fail themselves, they dilute the whole market, including the incumbents.
+L'idée : un secteur ne fait vivre qu'un nombre limité de vendeurs. En dessous,
+des clients restent sans réponse. Au-dessus, les marges de tous baissent, y
+compris celles des anciens.
 
-Questions to answer:
+Questions :
 
-- How many sellers does this sector already have where the user operates?
-  Count them roughly (market stalls, WhatsApp groups, TikTok shops, formal
-  shops). More sellers than the customer base can feed = red flag.
-- What is the "magic number" for this sector — how many players before
-  margins collapse? There is no formula; reason from prices and foot traffic.
-- Is the market growing faster than sellers appear? Growth creates room;
-  stagnation does not.
-- Is there a succession path? Incumbents retire, get tired, or want out.
-  Buying or partnering with an established player skips years of trust
-  building. Also: a new entrant can sometimes be absorbed if they bring
-  something genuinely new — but only for a limited window before they become
-  competition.
-- Are there empty sectors next door? The method loves adjacency: if
-  agriculture has too few players while banking has too many, the arbitrage
-  is moving people, not starting a me-too business.
+- Combien de vendeurs le secteur compte-t-il là où l'utilisateur opère ? Les
+  compter à peu près : étals, groupes WhatsApp, comptes TikTok, boutiques.
+- À partir de combien de vendeurs les marges s'effondrent-elles ? Il n'y a pas
+  de formule : raisonner sur les prix et l'affluence.
+- Les clients arrivent-ils plus vite que les vendeurs ?
+- Un commerçant installé veut-il arrêter ? Reprendre ou s'associer évite des
+  années à construire la confiance.
+- Le secteur voisin manque-t-il de vendeurs ?
 
-Kill signals: entering a visibly saturated sector with no differentiation;
-assuming "the market is huge" without counting actual sellers.
+Signaux mortels : entrer sans différence dans un secteur visiblement saturé ;
+affirmer que « le marché est énorme » sans avoir compté les vendeurs.
 
-## Commitment lens — a business is a soul exchange
+## Angle Engagement : qu'est-ce que le fondateur peut vraiment y mettre ?
 
-The core idea: a business is not a project, it is a deal where you give it
-your energy and it gives you money. There is no such thing as a "secondary
-business" — what you call secondary is someone else's primary business, and
-they give it everything while you give it a third. When it stops paying
-enough, you either leave entirely or you add a real second commitment, never
-a half one.
+L'idée : un business est un échange, de l'énergie contre de l'argent. Celui
+qui y met quelques heures affronte des concurrents qui y mettent leurs
+journées. Le temps partiel est donc une contrainte à intégrer au plan, pas une
+faute.
 
-Questions to answer:
+Questions :
 
-- Is this all-in or a side project? If the founder keeps a salary job "for
-  safety", say plainly what that costs the new business: a third of the
-  energy produces a third of the result.
-- Does the founder have the passion to survive the hard middle? Money alone
-  does not carry an entrepreneur through the years before it works — only
-  attachment to the dream does. If they would quit the moment a competitor
-  pays more, this is a money project, not a business.
-- What exactly is being exchanged? Time, savings, reputation, family time.
-  Name the real price, not the rosy version.
-- Is the founder ready to be "arrogant" in the method's sense: to claim the
-  goal publicly ("I will be number one") knowing most people will mock it?
-  That posture is fuel, not decoration.
+- Combien d'heures par semaine, réellement ? Ce business peut-il marcher avec
+  ces heures, ou faut-il une version plus petite ?
+- Connaît-il le métier : expérience, clients, fournisseurs, marges habituelles ?
+- Combien de mois de dépenses sont couverts sans revenu du business ? Qui
+  dépend de ce revenu ?
+- Qu'est-ce qui fera tenir le fondateur pendant les mois difficiles ?
+- Que met-il en jeu : épargne, temps, réputation, vie de famille ?
+- Est-il prêt à annoncer son objectif publiquement, au risque des moqueries ?
 
-Kill signals: "I'll try it on the side"; expecting results in months;
-the founder cannot say what they would do if the business failed.
+Signaux mortels : un projet qui exige un temps plein et n'en aura pas ; un
+départ d'emploi sans épargne ni première vente ; aucune idée de ce qui se
+passe en cas d'échec.
 
-## You lens — the product is you
+## Angle Vous : le produit, c'est aussi vous
 
-The core idea: customers do not buy the product, they buy what the seller
-degages — the persona, the story, the humor, the values. Two identical
-products with different sellers perform differently. The founder's face,
-voice and story are distribution assets, not vanity.
+L'idée : à produit égal, les clients choisissent souvent la personne : son
+histoire, son humour, ses valeurs. Le visage et la voix du fondateur sont des
+moyens de distribution.
 
-Questions to answer:
+Questions :
 
-- Does the founder have a persona worth following? Not fame — a recognizable
-  way of being: humor, honesty, a story ("my mother sold rice to pay my
-  school fees, now I sell cars"). If there is nothing personal to follow,
-  the business has no organic reach.
-- Can the founder be on camera / on audio without shame? Timidity is the
-  number-one silent killer in this method; it is fixable but only if named.
-- Does the product need a human front, or can it run anonymously? Both work,
-  but they demand different machines: product-is-you needs content
-  constantly; anonymous products need offers and distribution instead.
-- Would a stranger remember the founder after one video? If not, there is no
-  "you" asset yet — and building it takes months, not days.
+- Le fondateur a-t-il une manière d'être reconnaissable, une histoire vraie à
+  raconter ?
+- Peut-il parler à la caméra ou en audio ? La timidité se travaille, à
+  condition d'être nommée.
+- Le produit a-t-il besoin d'un visage ? Une marque anonyme peut marcher, mais
+  elle repose davantage sur l'offre et la distribution.
+- Un inconnu se souviendrait-il de lui après une vidéo ?
 
-Kill signals: founder refuses visibility but the product has no other
-differentiator; founder wants the audience without wanting to be known.
+Signaux mortels : refuser d'être visible alors que rien d'autre ne distingue
+le produit ; vouloir une audience sans accepter d'être connu.
 
-## Price lens — the Dior trap
+## Angle Prix : abordable pour le client, rentable pour le vendeur
 
-The core idea: positioning yourself beyond your customer's reach kills you
-twice — you sell little AND you signal you are not for "people like them".
-The goal early is not to be number one, it is to exist and be known. The
-15th perfume maker in town still sells; the 1st luxury brand nobody can
-afford sells nothing.
+L'idée : une image de luxe que les clients à portée ne peuvent pas payer coûte
+deux fois : peu de ventes, et le message « ce n'est pas pour vous ». Mais un
+prix accessible qui ne couvre pas les coûts tue le business plus sûrement
+encore.
 
-Questions to answer:
+Questions :
 
-- Who actually has the money AND the habit of buying this, today, within
-  reach? Not aspirational customers — reachable ones.
-- Is the price anchored to what the target customer spends on similar
-  things, or to what the founder wishes they spent?
-- Is there an accessible entry product (small size, trial, first purchase)
-  that lets a new customer say yes once before committing?
-- If the price feels "too cheap" to the founder, that is usually correct —
-  cheap reachable beats expensive aspirational at the start.
-- Does the pricing leave room for the offer mechanics (bundles,
-  subscriptions, anchors) that /strategy-offer will design?
+- Qui a l'argent ET l'habitude d'acheter cela, aujourd'hui, à portée ?
+- Le prix part-il de ce que ce client dépense déjà, ou de ce que le fondateur
+  aimerait qu'il dépense ?
+- **Que reste-t-il par vente une fois payés matière, main-d'œuvre, livraison,
+  frais de paiement et commissions ?**
+- **Combien de ventes par mois faut-il pour couvrir les charges fixes ? Est-ce
+  réaliste au vu du nombre d'acheteurs ?**
+- Existe-t-il un petit premier achat, lui aussi rentable ou assumé comme un
+  coût de publicité limité ?
 
-Kill signals: luxury positioning with no luxury distribution; prices copied
-from a market segment the founder cannot access; "it is expensive but it is
-worth it" said by someone who has never sold at that price.
+Signaux mortels : une marge nulle ou négative que « le volume » est censé
+rattraper ; un positionnement de luxe sans accès aux clients aisés ; un prix
+copié sur un segment hors de portée.

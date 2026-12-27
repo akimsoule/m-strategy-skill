@@ -1,83 +1,70 @@
-# The M. Strategy skill
+# m-strategy-skill
 
-Seven free Claude skills that test a business before you launch it — a method
-distilled from the public videos of the TikTok creator **@mister_strategies**
-(business strategy, West and Central African context).
+Sept skills Claude gratuits, en français, pour tester un business avant de le
+lancer. Ils sont pensés pour les commerçants et entrepreneurs d'Afrique de
+l'Ouest et centrale : vente sur WhatsApp, mobile money, marchés, TikTok.
 
-`skills/strategy-board` `skills/strategy-market` `skills/strategy-commitment` `skills/strategy-offer` `skills/strategy-image` `skills/strategy-content` `skills/strategy-deal`
+Licence MIT, sans inscription ni clé d'API.
 
-One of them is your board of directors: four members, each applying one lens
-from the method — how many sellers a market can feed, whether a business is a
-soul exchange, why the product is you, and the Dior trap of pricing beyond
-your customers' reach. The others go deeper on each lens, plus offer design,
-image audits, a content playbook and deal innovation.
+## Installation
 
-Free, MIT, no signup, no API key, nothing to connect.
-
-## Install
-
-Paste this repo link into Claude and say `install skill`:
-
-```
-https://github.com/akimsoule/m-strategy-skill
-
-install skill
-```
-
-Or as a plugin, in Claude Code:
+Dans Claude Code, comme plugin :
 
 ```
 /plugin marketplace add akimsoule/m-strategy-skill
 /plugin install m-strategy-skill@m-strategy-skill
 ```
 
-Claude Code namespaces plugin skills, so installed as a plugin they show up
-as `/m-strategy-skill:strategy-board` and so on. Copy the folders instead if
-you want plain `/strategy-board`:
+Les commandes s'appellent alors `/m-strategy-skill:strategy-board`, etc. Pour
+avoir `/strategy-board` tout court, copier les dossiers :
 
 ```bash
 git clone https://github.com/akimsoule/m-strategy-skill.git
+mkdir -p ~/.claude/skills
 cp -r m-strategy-skill/skills/strategy-* ~/.claude/skills/
 ```
 
-Project-local instead of global: copy the same folders into your repo's
-`.claude/skills/`. No Claude Code at all? Paste any single `SKILL.md` at the
-top of a chat and it runs as a mode. You lose the sub-agents, but the method
-works.
+Sans Claude Code : coller le contenu d'un `SKILL.md` au début d'une
+conversation. La méthode marche, sans les sous-agents. Pour `strategy-board`,
+coller aussi `lenses.md`.
 
-## The seven
+## Les sept skills
 
-| command | job | what it does |
+| Commande | Rôle | Ce qu'il fait |
 |---|---|---|
-| `/strategy-board` | Board of Directors | Four members — Market, Commitment, You, Price — each a sub-agent applying one lens of the method, score the idea, name what would kill it and vote go, go if, or pass. |
-| `/strategy-market` | Market Analyst | Counts sellers vs buyers, estimates the sector's carrying capacity ("the magic number"), and finds the three openings: succession, absorption, adjacency. |
-| `/strategy-commitment` | Founder Check | Interviews the founder on all-in vs side business, passion vs money, and prices the real exchange — verdict: ready, ready with conditions, or not ready. |
-| `/strategy-offer` | Offer Designer | Builds the offer customers say yes to: the recurring pain, the counted bundle, the anchor price, the subscription mechanic. |
-| `/strategy-image` | Image Auditor | Draws the circle of real buyers vs the claimed image, runs five checks, catches the Dior trap, and proposes the smallest realignment. |
-| `/strategy-content` | Content Strategist | The TikTok/social playbook: platform-as-machine, account named after the product, hook in the first second, entertain first sell inside, humor as distribution. |
-| `/strategy-deal` | Deal Architect | Finds incumbents whose billing, enforcement, distribution or legitimacy can carry the product, and designs the three-way-win pilot. |
-
-## How they fit together
+| `/strategy-board` | Conseil | Quatre angles (Marché, Engagement, Vous, Prix) notent l'idée, nomment ce qui la tuerait et votent. |
+| `/strategy-market` | Marché | Compte vendeurs et acheteurs, estime le seuil de saturation, cherche les ouvertures. |
+| `/strategy-commitment` | Fondateur | Temps, épargne, personnes à charge, motivation ; choisit un rythme réaliste. |
+| `/strategy-offer` | Offre | Lot, prix, abonnement, puis marge et seuil de rentabilité. |
+| `/strategy-image` | Image | Compare les vrais acheteurs à l'image visée, propose le plus petit ajustement. |
+| `/strategy-content` | Contenu | Plan de 30 jours pour TikTok et les réseaux, jusqu'à l'achat. |
+| `/strategy-deal` | Accords | Trouve un partenaire installé et conçoit un pilote à trois gagnants. |
 
 ```
 board -> market -> commitment -> offer -> image -> content -> deal
 ```
 
-Start with `/strategy-board` on a new idea: it writes `strategy/idea.md`,
-convenes the four lenses and produces `strategy/board.md` with a vote and a
-checklist. Every later skill reads whatever is already in `strategy/` — they
-can also run standalone.
+Commencer par `/strategy-board` pour une nouvelle idée. Chaque skill lit ce qui
+existe déjà dans `strategy/` et marche aussi seul.
+
+## Limites
+
+Ces skills aident à réfléchir. Les chiffres valent ce que valent les
+estimations de départ, et rien ne remplace quelques ventes à de vrais clients.
+Ils ne remplacent pas non plus un comptable, un juriste ou un conseiller
+financier.
 
 ## Attribution
 
-These skills distill the **public method** of the TikTok creator
-`@mister_strategies` — his recurring arguments about market capacity,
-commitment, personal branding, pricing, content and deal-making, gathered
-from his public videos and adapted into reusable workflows.
+Une partie des idées s'inspire des vidéos publiques du créateur TikTok
+`@mister_strategies`, reformulées et adaptées. D'autres sont des ajouts,
+notamment le calcul de la marge et la prise en compte de l'épargne.
+[SOURCES.md](SOURCES.md) relie chaque idée à sa vidéo et signale les ajouts,
+y compris là où le pack s'écarte de la source.
 
-They are not him, they do not speak for him, and they do not claim his
-endorsement. Apply the method, not the man.
+Ce projet est indépendant : le créateur n'y participe pas, ne l'a pas approuvé
+et n'est pas responsable de son contenu.
 
-## License
+## Licence
 
-MIT — see [LICENSE](LICENSE).
+MIT, voir [LICENSE](LICENSE).

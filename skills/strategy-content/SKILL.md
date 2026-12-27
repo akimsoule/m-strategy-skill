@@ -1,105 +1,102 @@
 ---
 name: strategy-content
 description: >-
-  Content playbook in the style of @mister_strategies' TikTok method:
-  treats the platform as a machine that reads watch behavior, names the
-  account after the product, hooks in the first second, entertains first and
-  sells inside the content, and uses humor to reach buyers hiding behind
-  likes. Use when the user says "how do I grow on TikTok", "my videos get no
-  views", "social media strategy", "content plan", "should I post my
-  product", "how to sell on TikTok", or wants the You lens of the strategy
-  board turned into a posting plan.
-argument-hint: "<the business or account to grow>"
+  Construit un plan de contenu pour TikTok et les réseaux : nom de compte
+  clair, accroche dès la première seconde, divertir d'abord et vendre à
+  l'intérieur, humour comme moyen de diffusion, plan sur 30 jours. À utiliser
+  quand l'utilisateur dit « comment percer sur TikTok », « mes vidéos ne font
+  pas de vues », « j'ai des vues mais pas de ventes », « plan de contenu »,
+  « comment vendre sur TikTok », « social media strategy », ou veut
+  transformer l'angle Vous du conseil en plan de publication.
+argument-hint: "<le business ou le compte à développer>"
 ---
 
 # strategy-content
 
-The method's media doctrine, distilled. It is not "post consistently and
-engage" — it is a specific machine with specific rules, built for contexts
-where TikTok, WhatsApp and word of mouth are the real media, not a fallback.
+Un plan pour les marchés où TikTok, WhatsApp et le bouche-à-oreille sont les
+vrais médias.
 
-What the user typed after `/strategy-content`: `$ARGUMENTS`. If blank, read
-`strategy/idea.md` plus `strategy/image.md` and `strategy/offer.md` if they
-exist.
+Ce que l'utilisateur a écrit après `/strategy-content` : `$ARGUMENTS`. Si c'est
+vide, lire `strategy/idea.md`, puis `strategy/image.md` et `strategy/offer.md`
+s'ils existent. Répondre dans la langue de l'utilisateur.
 
-## The doctrine
+## Les principes
 
-### 1. The platform is a machine, not an audience
+### 1. La plateforme observe les comportements
 
-TikTok does not show videos to "people" — it shows them to predicted
-watchers. It learns from behavior: who scrolls past what, who watches to
-the end, who shares. Every creative decision below serves the machine's
-prediction, because the machine decides reach before any human does.
+Elle montre une vidéo à ceux qui, selon elle, vont la regarder, d'après ce que
+les gens font : passer, rester, partager. Le détail de l'algorithme n'est pas
+public et change ; s'appuyer sur les statistiques du compte. En pratique,
+l'accroche vient dans la première seconde, le contexte ensuite.
 
-Practical consequence: the first second decides everything. If the opening
-is not interesting, the machine classifies the video as boring and stops
-showing it. Hook in second one, context in second three.
+### 2. Un nom de compte qui dit ce que vous vendez
 
-### 2. Name the account after the product
+Mettre le produit ou l'entreprise dans le nom du compte : on doit comprendre
+l'activité avant de regarder une vidéo (« Awa Poisson braisé » plutôt que
+« Awa228 »). Si la personne est la marque, son nom suffit
+et la bio précise l'activité. Deux comptes (un qui vend, un qui divertit) sont
+possibles si le temps le permet ; sinon, un seul.
 
-The method's rule: the account name should tell a scroller what you sell
-before they watch a single video. "Poisson brisé" not "Chez Awa". The
-business account and the personality account can be different accounts —
-the method runs both: one sells, one entertains, and they feed each other.
+### 3. Divertir d'abord, vendre à l'intérieur
 
-### 3. Entertain first, sell inside
+Un compte qui ne fait que vendre touche surtout ceux qui voulaient déjà
+acheter. La majorité des vidéos doit valoir la peine d'être regardée sans rien
+acheter. Le produit peut apparaître dans chacune, comme un accessoire de
+l'histoire ; les vidéos qui ne font que vendre restent rares, une sur cinq au
+plus pour commencer. Une vidéo qui s'ouvre sur « Bonjour, je vends... » perd
+presque tout le monde.
 
-The feed rewards content that keeps people watching for its own sake.
-Product placement works when it is embedded in entertainment, not when it
-is the entertainment. The method's ratio is generous: mostly content that
-makes people laugh or feel something, product mentions rare but real
-("une vidéo de poisson par mois"). A page that only sells trains the
-machine to show it only to people already buying — you never reach the
-new ones.
+### 4. L'humour fait circuler
 
-### 4. Humor is distribution
+On partage plus volontiers ce qui fait rire. Des gens qui n'achèteront jamais
+portent la vidéo jusqu'à ceux qui achèteront. Ne pas viser uniquement les
+acheteurs visibles.
 
-People share what makes them laugh far more than what informs them. A
-funny video reaches people who will never buy — and their likes and shares
-carry the video into the feed of people who WILL buy, hidden deep in the
-network. The method calls these the buyers "cachés loin dans les likes".
-Do not optimize only for the visible buyers; optimize for the spread that
-finds the invisible ones.
+### 5. Le produit, c'est aussi vous
 
-### 5. The product is you
+Montrer qui est le fondateur : son histoire, ses valeurs, ses avis. L'audience
+s'attache à la personne et le produit suit.
 
-From `/strategy-image` and the You lens: the persona is the asset. Videos
-that show who the founder is — story, values, humor, opinions — build the
-audience that later buys anything the founder sells. Promote the person;
-the product rides along.
+### 6. Garder la même cible
 
-## The plan
+La plateforme apprend à qui montrer le compte. Changer sans cesse de sujet
+brouille cet apprentissage : choisir un public et s'y tenir, en acceptant moins
+de vues quand on s'en écarte.
 
-Build a 30-day plan in this shape:
+### 7. Un chemin vers l'achat
+
+Des vues sans ventes signalent souvent un chemin absent. Chaque profil
+indique une seule action : un numéro WhatsApp, un lien, une adresse. Prévoir
+qui répond et sous quel délai.
+
+## Le plan
+
+Écrire `strategy/content.md` :
 
 ```markdown
-# Content plan: <account/business>
-## Positioning (what the account name says, what the feed promises)
-## The two accounts (seller vs persona — or one, if the user is the brand)
-## Weekly rhythm: X entertaining / Y product / Z personal — with real numbers
-## The first 10 video concepts (hook in the first line of each)
-## Metrics that matter here (shares, watch completion, profile visits — not likes)
-## What to kill after 30 days
+# Plan de contenu : <compte ou business>
+## Positionnement (ce que dit le nom, ce que promet le fil)
+## Un ou deux comptes, et pourquoi
+## Rythme par semaine : X divertissement / Y produit / Z personnel
+## Les 10 premières vidéos (accroche, format, rôle)
+## Le chemin vers l'achat
+## Ce qu'on mesure (partages, durée de visionnage, visites du profil, messages, ventes)
+## Ce qu'on arrête après 30 jours
 ```
 
-Rules for the concepts: each one names its hook (the first-second
-promise), its format (skit, story, demo, rant, before/after), and which
-lens it serves — entertainment, product, or persona.
+Une idée de série quand on part de zéro : chaque jour, un produit imaginé pour
+une personnalité locale différente, présenté puis offert. Prévoir le coût des
+produits offerts dans le budget de communication (`/strategy-offer`), et ne
+jamais laisser croire que la personne soutient la marque.
 
-## Output
+Le rythme doit tenir dans les heures notées dans `strategy/commitment.md`.
+Donner ensuite le changement le plus important à faire CETTE semaine.
 
-Write `strategy/content.md` with the plan above. Then tell the user the
-single most important change to make THIS week — the method prefers one
-correct move over thirty aspirational ones.
+## Règles
 
-## Rules
-
-- Do not promise virality. Promise the mechanics: hook, entertainment
-  ratio, consistency, review cycle.
-- Respect the local context: humor, references and platforms that work
-  where the user actually is. TikTok is the example, not the only street.
-- If the founder cannot be on camera, the plan shifts to formats that work
-  without a face (voiceover, text, product-only) — and says plainly that
-  this caps reach.
-- Never advise engagement bait that poisons the account (fake urgency,
-  rage bait) — the method plays long games, not tricks.
+- Ne pas promettre de vues ni de viralité.
+- Respecter le contexte local : humour, références, plateformes, langues.
+- Sans visage à l'écran, passer à la voix off, au texte ou au produit. C'est
+  possible, mais l'attachement à la personne sera plus lent.
+- Pas de fausse urgence, de faux avis ni de provocation gratuite.
+- Demander l'accord des personnes filmées, clients compris.

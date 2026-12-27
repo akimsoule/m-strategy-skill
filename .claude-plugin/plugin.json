@@ -1,7 +1,7 @@
 {
   "name": "m-strategy-skill",
-  "description": "Seven free Claude skills that pressure-test a business the way the TikTok creator @mister_strategies does: a four-member board, market capacity, founder commitment, offer design, image-vs-reality audit, a content playbook and deal innovation. Free, MIT.",
-  "version": "1.0.0",
+  "description": "Sept skills Claude gratuits, en français, pour tester un business avant de le lancer : conseil à quatre angles, capacité du marché, engagement du fondateur, offre et marge, image, contenu et accords.",
+  "version": "2.0.0",
   "license": "MIT",
   "keywords": [
     "claude-code",
