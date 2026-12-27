@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "m-strategy-skill",
+  "description": "The M. Strategy skill pack for Claude",
+  "owner": {
+    "name": "m-strategy-skill contributors"
+  },
+  "plugins": [
+    {
+      "name": "m-strategy-skill",
+      "description": "Seven Claude skills that test a business before you launch it: a board, a market-capacity analyst, a commitment check, an offer designer, an image audit, a content playbook and a deal innovator.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/m-strategy-skill"
+    }
+  ]
+}
