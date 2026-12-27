@@ -1,18 +1,14 @@
 # The M. Strategy skill
 
-Seven free Claude skills that test a business before you launch it — a method
-distilled from the public videos of the TikTok creator **@mister_strategies**
-(business strategy, West and Central African context).
+Seven Claude skills that test a business before you launch it, built for West
+and Central African markets: WhatsApp orders, mobile money, market stalls,
+TikTok. Free, MIT, no signup, no API key, nothing to connect.
 
-`skills/strategy-board` `skills/strategy-market` `skills/strategy-commitment` `skills/strategy-offer` `skills/strategy-image` `skills/strategy-content` `skills/strategy-deal`
+`skills/strategy-board` `skills/strategy-market` `skills/strategy-commitment`
+`skills/strategy-offer` `skills/strategy-image` `skills/strategy-content`
+`skills/strategy-deal`
 
-One of them is your board of directors: four members, each applying one lens
-from the method — how many sellers a market can feed, whether a business is a
-soul exchange, why the product is you, and the Dior trap of pricing beyond
-your customers' reach. The others go deeper on each lens, plus offer design,
-image audits, a content playbook and deal innovation.
-
-Free, MIT, no signup, no API key, nothing to connect.
+The skills are written in English and answer in your language.
 
 ## Install
 
@@ -31,53 +27,66 @@ Or as a plugin, in Claude Code:
 /plugin install m-strategy-skill@m-strategy-skill
 ```
 
-Claude Code namespaces plugin skills, so installed as a plugin they show up
-as `/m-strategy-skill:strategy-board` and so on. Copy the folders instead if
-you want plain `/strategy-board`:
+Installed as a plugin, the commands show up as
+`/m-strategy-skill:strategy-board` and so on. For plain `/strategy-board`, copy
+the folders:
 
 ```bash
 git clone https://github.com/akimsoule/m-strategy-skill.git
+mkdir -p ~/.claude/skills
 cp -r m-strategy-skill/skills/strategy-* ~/.claude/skills/
 ```
 
-Project-local instead of global: copy the same folders into your repo's
-`.claude/skills/`. No Claude Code at all? Paste any single `SKILL.md` at the
-top of a chat and it runs as a mode. You lose the sub-agents, but the method
-works.
+For one project only, copy them into its `.claude/skills/`. Without Claude Code,
+paste a `SKILL.md` at the top of a chat (for the board, paste `lenses.md` too).
+You lose the sub-agents, but the method works.
 
 ## The seven
 
 | command | job | what it does |
-|---|---|---|
-| `/strategy-board` | Board of Directors | Four members — Market, Commitment, You, Price — each a sub-agent applying one lens of the method, score the idea, name what would kill it and vote go, go if, or pass. |
-| `/strategy-market` | Market Analyst | Counts sellers vs buyers, estimates the sector's carrying capacity ("the magic number"), and finds the three openings: succession, absorption, adjacency. |
-| `/strategy-commitment` | Founder Check | Interviews the founder on all-in vs side business, passion vs money, and prices the real exchange — verdict: ready, ready with conditions, or not ready. |
-| `/strategy-offer` | Offer Designer | Builds the offer customers say yes to: the recurring pain, the counted bundle, the anchor price, the subscription mechanic. |
-| `/strategy-image` | Image Auditor | Draws the circle of real buyers vs the claimed image, runs five checks, catches the Dior trap, and proposes the smallest realignment. |
-| `/strategy-content` | Content Strategist | The TikTok/social playbook: platform-as-machine, account named after the product, hook in the first second, entertain first sell inside, humor as distribution. |
-| `/strategy-deal` | Deal Architect | Finds incumbents whose billing, enforcement, distribution or legitimacy can carry the product, and designs the three-way-win pilot. |
+| --- | --- | --- |
+| `/strategy-board` | Board of Directors | Four lenses (Market, Commitment, You, Price), each a sub-agent, score the idea, name what would kill it and vote. |
+| `/strategy-market` | Market Analyst | Counts sellers and buyers, estimates the saturation point, finds the openings. |
+| `/strategy-commitment` | Founder Check | Time, experience, savings, dependents, motivation; picks a realistic pace. |
+| `/strategy-offer` | Offer Designer | The pack, the price, the subscription, then the margin and the break-even. |
+| `/strategy-image` | Image Auditor | Compares real buyers with the claimed image and proposes the smallest fix. |
+| `/strategy-content` | Content Strategist | A 30-day plan for TikTok and social media, through to the sale. |
+| `/strategy-deal` | Deal Architect | Finds an established partner and designs a pilot with three winners. |
 
-## How they fit together
+## How to use it
 
 ```
 board -> market -> commitment -> offer -> image -> content -> deal
 ```
 
-Start with `/strategy-board` on a new idea: it writes `strategy/idea.md`,
-convenes the four lenses and produces `strategy/board.md` with a vote and a
-checklist. Every later skill reads whatever is already in `strategy/` — they
-can also run standalone.
+Start with `/strategy-board` on a new idea. It writes `strategy/idea.md` in your
+project; each later skill reads what the others wrote there. Any of them also
+runs on its own.
 
-## Attribution
+[tests/prompts.md](tests/prompts.md) has example prompts with the expected
+result.
 
-These skills distill the **public method** of the TikTok creator
-`@mister_strategies` — his recurring arguments about market capacity,
-commitment, personal branding, pricing, content and deal-making, gathered
-from his public videos and adapted into reusable workflows.
+## Fine print
 
-They are not him, they do not speak for him, and they do not claim his
-endorsement. Apply the method, not the man.
+**This is not the creator.** Part of the ideas is inspired by the public videos
+of the TikTok creator `@mister_strategies`, reworded and adapted. He is not
+involved in this project, has not endorsed it and is not responsible for it.
+Other ideas are additions. [SOURCES.md](SOURCES.md) links each idea to its video
+and flags the additions, including where this pack departs from the source.
+
+**The numbers are only as good as the inputs.** Estimates are labeled as
+estimates. Nothing replaces a few sales to real customers.
+
+**Not financial, legal or tax advice.** Check costs, contracts and local rules
+with a professional.
+
+## Credit
+
+The format of the pack (a board of lenses, skills that share a folder, this
+README) is adapted from
+[founder-skill](https://github.com/Jakeschincariol/founder-skill) by Jake
+Schincariol, MIT.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE).

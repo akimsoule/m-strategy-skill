@@ -1,71 +1,63 @@
 ---
 name: strategy-market
 description: >-
-  Sector-capacity analysis in the style of @mister_strategies' "plan
-  anti-déficit": estimates how many sellers a market can absorb before
-  everyone starves, spots saturation, finds succession and buyout openings,
-  and maps adjacent sectors where demand exceeds supply. Use when the user
-  says "is this market saturated", "how many competitors can this handle",
-  "should I enter this sector", "find a gap in my market", "market size for
-  my business", or wants the Market lens of the strategy board answered in
-  depth.
+  Your market analyst. Estimates how many sellers a sector can feed before
+  margins collapse, says whether it is saturated, and finds the openings: a
+  business to take over, something genuinely new, or a less crowded sector next
+  door. Use when the user says "is this market saturated", "there are too many
+  competitors", "should I enter this sector", "how many competitors can this
+  handle", "find a gap in my market", or wants the board's Market lens answered
+  in depth.
 argument-hint: "<the sector or business idea to analyze>"
 ---
 
 # strategy-market
 
-The board's Market lens, taken alone and taken seriously. The question is
-never "how big is the market" — it is "how many sellers can this market feed
-before they start eating each other".
+The board's Market lens, in depth. The question is not "how big is the market"
+but "how many sellers can this market feed".
 
 What the user typed after `/strategy-market`: `$ARGUMENTS`. If blank, read
-`strategy/idea.md` (create it first via `/strategy-board` Step 0 if missing).
+`strategy/idea.md` (if missing, create it with Step 0 of `/strategy-board`).
+Answer in the user's language.
 
 ## The method
 
-### 1. Count the sellers, not the customers
+### 1. Count the sellers, then the buyers
 
-Estimate the number of actual sellers in the sector where the user operates:
-market stalls, WhatsApp sellers, TikTok shops, formal shops, informal
-producers. Rough is fine — an order of magnitude beats a fantasy TAM.
+Estimate the real sellers where the user operates: stalls, WhatsApp sellers,
+TikTok accounts, shops, informal producers. An order of magnitude is enough.
+Then estimate the people who actually buy in this sector, not the population.
 
-Then estimate the customer base that actually buys in this sector (not the
-population — the buyers). The ratio sellers/buyers tells you the pressure:
+- Few sellers for many buyers: there is room. Also check why nobody took it.
+- Balanced: entry is possible with a real difference.
+- Too many sellers: margins are already falling, one more makes it worse.
 
-- Far fewer sellers than buyers can feed: room to enter, possibly a gap.
-- Roughly matched: healthy; entry possible with differentiation.
-- More sellers than buyers can feed: dilution. Everyone's margins are already
-  shrinking; a new entrant makes it worse for themselves AND the incumbents.
+### 2. Estimate the magic number
 
-### 2. Find the magic number
+How many sellers before each one sells too little to live on?
 
-Reason about the sector's carrying capacity: how many sellers before prices
-collapse or volumes per seller fall below survival? Use observed prices,
-foot traffic, sell-through speed. There is no formula — argue it from what
-the user can see, and say what you assumed.
+```
+sales per seller = the sector's purchases per month / number of sellers
+```
+
+Compare the result with the sales needed to cover fixed costs (see
+`/strategy-offer`). State every assumption.
 
 ### 3. Look for the three openings
 
-The method's favorite moves, in order of safety:
+1. **Takeover.** A seller wants out: retiring, tired, moving. Taking over their
+   customers, spot and suppliers saves years. First check their books, their
+   debts and why they are leaving.
+2. **Something new.** A product or service nobody offers opens a window, which
+   closes when others copy it. Set a date in advance: if it has not caught on
+   by then, stop.
+3. **The sector next door.** It is short of sellers while yours overflows.
+   Moving your skills there often beats cloning a saturated business.
 
-1. **Succession.** An incumbent wants out — retiring, tired, broke, moving.
-   Buying their customer base, their spot, their supplier relationships
-   skips years of trust building. Ask the user: who in this sector looks
-   ready to sell?
-2. **Absorption.** A new entrant brings something genuinely new (a product
-   nobody sells, a service nobody offers). They get a window — months, maybe
-   a year or two — before they become part of the dilution problem. The
-   window closes; move fast or don't bother.
-3. **Adjacency.** The sector next door has too few players while yours has
-   too many. The arbitrage is moving people and skills, not cloning a
-   saturated business. (The canonical example from the method: too few
-   farmers, too many bankers — move the young toward the empty field.)
+### 4. Check the trend
 
-### 4. Check the trend, not the snapshot
-
-Is the sector growing (new customers appearing faster than sellers) or
-stagnant? Growth creates room even in crowded sectors. A shrinking sector
-with many sellers is the worst combination — say so plainly.
+Are customers arriving faster than sellers? Growth makes room even in a crowded
+sector. A shrinking sector with many sellers is the worst combination.
 
 ## Output
 
@@ -73,21 +65,19 @@ Write `strategy/market.md`:
 
 ```markdown
 # Market read: <sector>
-## Sellers vs buyers (your estimate, with assumptions)
+## Sellers and buyers (estimates and assumptions)
 ## The magic number (and why)
 ## Verdict: room / crowded / saturated
-## The openings: succession / absorption / adjacency — with names if the user knows them
+## The openings: takeover / something new / next door
 ## What would change this read
-## Open questions for /strategy-board or the user
+## Open questions
 ```
 
 ## Rules
 
-- Every number is an estimate — label it as such and show the reasoning. A
-  wrong number with visible logic beats a precise fantasy.
-- "The market is huge" is not an answer. "There are ~40 sellers for ~2,000
-  weekly buyers at this price point" is.
-- If the user operates where formal data does not exist (informal markets,
-  WhatsApp commerce), counting by hand is the method — do it with the user,
-  ask them what they see.
-- End with a clear verdict. "It depends" without criteria is not a verdict.
+- Every number is an estimate: say so and show the reasoning.
+- "The market is huge" is not an answer. "About 40 sellers for 2,000 weekly
+  buyers at this price" is.
+- With no official data, count by hand with the user: ask what they see, or
+  send them to count for a day.
+- End with a clear verdict. "It depends" without criteria is not one.

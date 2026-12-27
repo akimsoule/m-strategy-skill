@@ -1,68 +1,62 @@
 ---
 name: strategy-image
 description: >-
-  Image-vs-reality audit in the style of @mister_strategies' Dior perfume
-  example: checks who the business actually sells to versus who it pretends
-  to sell to, catches luxury positioning that reaches nobody, and realigns
-  the image with reachable customers. Use when the user says "who is my
-  real customer", "my branding is off", "should I look more premium",
-  "why don't rich people buy from me", "audit my image", or wants the Price
-  and You lenses of the strategy board checked against reality.
-argument-hint: "<the business and its current image/positioning>"
+  Your image auditor. Compares the customers who really buy with the ones the
+  brand claims to serve, catches positioning too luxurious for the customers
+  within reach, and proposes the smallest useful fix. Use when the user says
+  "who is my real customer", "my branding is off", "should I look more
+  premium", "why don't rich people buy from me", "audit my image", or wants the
+  board's Price and You lenses checked against reality.
+argument-hint: "<the business and its current image>"
 ---
 
 # strategy-image
 
-The trap the method names after Dior: a beautiful perfume nobody in your
-neighborhood can afford. You can be the best-made product in town and sell
-nothing, because the people who see you cannot pay you — and the people who
-can pay you never see you.
+The out-of-reach luxury trap: a high-quality, therefore expensive, product that
+nobody around you can buy. The people who see you cannot pay, and the people
+who can pay do not see you.
 
 What the user typed after `/strategy-image`: `$ARGUMENTS`. If blank, read
-`strategy/idea.md` plus `strategy/offer.md` if it exists.
+`strategy/idea.md`, and `strategy/offer.md` if it exists. Answer in the user's
+language.
 
 ## The audit
 
 ### 1. Draw the two circles
 
-- **Circle A — who actually buys today** (or would realistically, within
-  reach): their income, their habits, where they shop, what they already
-  spend on this category.
-- **Circle B — who the image claims to serve**: the aspirational customer
-  in the branding, the price point, the locations, the tone.
+- **Circle A, the real buyers** (current or within reach): income, habits,
+  where they shop, what they already spend on this need.
+- **Circle B, the customers the image targets**: those suggested by the visuals,
+  the price, the place and the tone.
 
-The audit is the distance between A and B. Some distance is ambition; too
-much is the Dior trap.
+The audit measures the distance between A and B. A little is ambition; too much
+is the trap.
 
 ### 2. Run the five checks
 
-1. **Price vs wallet.** Does the price sit inside what Circle A already
-   spends on this category? If the cheapest reachable version of the
-   product costs more than Circle A's monthly discretionary spend, the
-   image is lying.
-2. **Place vs habit.** Does the business physically or digitally live where
-   Circle A already goes? A luxury boutique in a neighborhood that shops at
-   the market is a billboard to nobody.
-3. **Tone vs identity.** Does the way the business talks match how Circle A
-   talks? Over-formal copy, foreign aesthetics, English-first branding in a
-   French-speaking market — each is a "this is not for you" signal.
-4. **The entry door.** Is there a small first purchase that lets a Circle A
-   customer say yes once (small size, trial, entry pack)? Without it, every
-   exposure ends in "too expensive" and the customer never returns.
-5. **The 15th vs the 1st.** The method's rule: early on, the goal is to
-   exist and be known — be the 15th recognizable player in the category,
-   not the unreachable number one. Ask the user which they are actually
-   building toward, and whether that is a choice or a fantasy.
+1. **Price and wallet.** Does the price fit what Circle A already spends?
+2. **Place and habits.** Is the business where Circle A already goes, in town
+   and online?
+3. **Tone and identity.** Does it talk like its customers? A stiff tone, or an
+   English-first brand in a French-speaking market, can say "not for you".
+4. **The entry door.** Is there a small first purchase (small size, trial)?
+5. **Known before first.** Early on, better the fifteenth seller people know
+   than the first one nobody can buy from.
 
-### 3. The fix, if the circles are far apart
+### 3. The fix
 
-Give the smallest realignment that closes the gap — not a full rebrand:
+Propose the smallest useful change, not a rebrand:
 
-- Add an accessible entry product at Circle A's price.
-- Move or mirror the offer into Circle A's channels (market stall,
-  WhatsApp, TikTok — see `/strategy-content`).
-- Rewrite the first-touch message in Circle A's language and references.
-- Keep the premium line only if it funds itself; otherwise it is decoration.
+- Add an entry product at Circle A's price, **after checking its margin** with
+  `/strategy-offer`.
+- Bring the offer into Circle A's channels: market, WhatsApp, TikTok.
+- Rewrite the first message in their words and references.
+- Keep the premium line if it pays for itself.
+
+If the founder already has access to Circle B (contacts, places they go), the
+other option is to own the high end and speak only to them. Present both. And
+if years of trying have sold almost nothing, raise the question of a different
+product.
 
 ## Output
 
@@ -70,18 +64,17 @@ Write `strategy/image.md`:
 
 ```markdown
 # Image audit: <business>
-## Circle A (real buyers) vs Circle B (claimed image)
-## The five checks, pass/fail with reasons
+## Circle A (real buyers) and Circle B (claimed image)
+## The five checks, with reasons
 ## The gap, named plainly
-## The smallest realignment (one or two moves, not a rebrand)
-## What to keep premium — and why it can stay
+## The smallest fix (one or two moves)
+## What stays premium, and why
 ```
 
 ## Rules
 
-- "Premium" is not the enemy; unreachable premium is. A business can keep a
-  high-end line if the volume line carries it — say which is which.
-- Do not let the user hide behind "our customers are different". If Circle A
-  does not exist yet, the image is ahead of the business — say so.
-- This audit feeds `/strategy-offer` (pricing) and `/strategy-content`
-  (channel and tone). Cross-reference, do not duplicate.
+- Premium is not the enemy; out-of-reach premium is.
+- "Our customers are different" is proven by sales.
+- Say what comes from the user and what is assumed.
+- Price and margin belong to `/strategy-offer`, channel and tone to
+  `/strategy-content`: point there, do not repeat.

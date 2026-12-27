@@ -1,75 +1,95 @@
 ---
 name: strategy-offer
 description: >-
-  Offer engineering in the style of @mister_strategies' pressing-shop
-  example: takes a raw product or service and builds the offer customers
-  actually say yes to — the bundle, the anchor price, the subscription
-  mechanic, the non-cumulative cap, the recurring pain being solved. Use
-  when the user says "how should I package this", "what price should I
-  charge", "design my offer", "make a subscription", "bundle my products",
-  "why won't anyone buy my thing", or wants the Price lens of the strategy
-  board turned into a concrete offer.
+  Your offer designer. Turns a product or service into an offer that is easy to
+  accept and profitable: the recurring pain, a counted bundle, an honest
+  reference price, a subscription or prepaid pack, then the margin and the
+  break-even. Use when the user says "what price should I charge", "how should
+  I package this", "design my offer", "make a subscription", "bundle my
+  products", "why won't anyone buy my thing", "am I making money at this
+  price", or wants the board's Price lens turned into a concrete offer.
 argument-hint: "<the product or service to package>"
 ---
 
 # strategy-offer
 
-The board tells you whether to launch; this skill builds what you launch
-WITH. An offer is not a price — it is a machine that makes saying yes easy
-and saying no expensive.
+The board says whether to launch; this skill builds what you launch with. An
+offer must be easy for the customer to accept AND leave money for the seller.
 
 What the user typed after `/strategy-offer`: `$ARGUMENTS`. If blank, read
-`strategy/idea.md` (and `strategy/board.md` / `strategy/market.md` if they
-exist — the offer must fit what the board and the market analysis decided).
+`strategy/idea.md`, then `strategy/board.md` and `strategy/market.md` if they
+exist. Answer in the user's language.
 
 ## The method
 
-Work through these five moves, in order. Each one is drawn from the method's
-own examples.
-
 ### 1. Name the recurring pain, not the product
 
-Customers do not buy tenues washed — they buy back their Sundays. They do
-not buy perfume — they buy to smell like someone. Find the recurring pain
-the product removes (time, effort, status, fear, access) and make THAT the
-headline of the offer. If the user can only describe the product, ask what
-the customer gets back.
+A laundry customer does not buy washed clothes, they buy back their Sundays.
+Find what the product removes (time, effort, worry) or brings (looks, access)
+and make that the headline. If the user can only describe the product, ask what
+the customer gets out of it.
 
-### 2. Bundle into a countable unit
+### 2. Work out the cost of one unit
 
-Raw services sold per-unit ("wash one shirt for X") compete on price and
-get negotiated to death. The method's move: sell a counted bundle with a
-fixed total — "100 tenues à 10.000" — which does three things at once:
+Before any price. Add up materials, labor (including the founder's time),
+packaging, delivery, mobile money fees, commissions and losses. An unknown cost
+is asked for or estimated with the user, never silently.
 
-- The customer does one mental calculation, not twenty.
-- The bundle hides the per-unit price (anchoring: 10.000 for 100 feels
-  cheaper than 500 per tenues even when it is not).
-- Volume becomes predictable for the seller.
+### 3. Bundle into a counted pack
 
-Ask: what is the natural counted unit for this product? Sessions, items,
-kilos, hours, deliveries — whatever the customer already counts.
+A service sold by the piece gets negotiated forever. A pack with a fixed total
+is understood at a glance, makes volume predictable and ends the haggling over
+each item.
 
-### 3. Add the subscription mechanic when the pain is recurring
+An invented example, to replace with real numbers:
 
-If the pain returns (weekly washing, monthly delivery, daily commute), the
-offer should too: a subscription or a prepaid pack that renews. The
-subscription does not just smooth revenue — it locks the customer before a
-competitor can reach them. Non-negotiable detail from the method: make the
-cap explicit and non-cumulative ("100 tenues or nothing — you cannot bank
-the leftovers"). Scarcity inside the subscription drives usage and renewal.
+| | By the piece | Pack of 20 |
+| --- | --- | --- |
+| Customer price | 500 | 8,000 (400 each) |
+| Cost to the seller | 250 | 5,000 |
+| Left for the seller | 250 | 3,000 (150 each) |
 
-### 4. Anchor, then discount visibly
+The customer saves 2,000 and the seller still makes 3,000 per pack. At 4,000 a
+pack, the seller would lose 1,000 on every sale: the more they sold, the more
+they would lose.
 
-Show the reference price first (what it would cost piecemeal), then the
-offer price. The gap is the perceived deal. Never lead with the discounted
-price alone — the anchor is what makes it feel like a deal.
+### 4. Add a subscription if the need comes back
 
-### 5. Price against reachable customers
+Weekly laundry, monthly delivery, daily commute: offer a subscription or a
+prepaid pack. Set a clear cap and say **before the purchase** whether unused
+items are lost or carried over. Work out the margin assuming the customer uses
+everything: a subscription that only pays when customers forget it is fragile.
 
-Cross-check with the Price lens: the offer must sit inside what the actual
-target customer already spends on this category, not what the founder
-wishes they spent. If `/strategy-image` has flagged a Dior-trap problem,
-fix the price here before writing copy.
+Two extras that cost little once grouped: pickup and delivery on a fixed day
+for a small supplement, and a related service handled by a partner.
+
+### 5. Show an honest reference price
+
+Show the by-the-piece price really charged, then the pack price. The saving must
+be real. Never inflate the reference price or invent a promotion: in a
+neighborhood or a WhatsApp group, word gets around.
+
+### 6. Check the margin and the break-even
+
+```
+margin per pack     = pack price - pack cost
+packs to break even = monthly fixed costs / margin per pack (rounded up)
+```
+
+With 60,000 in fixed costs and a margin of 3,000, that is 20 packs a month. Run
+the numbers in code if a tool allows it, otherwise lay them out line by line.
+Then check:
+
+- Is the margin positive? If not, the offer does not ship.
+- Is that number of sales realistic (`strategy/market.md`) and doable in the
+  hours available (`strategy/commitment.md`)?
+- What happens to the margin if costs rise 20%?
+
+### 7. Check the customer can pay
+
+The price must fit what the customer already spends on this need. If the
+affordable price is below cost, do not sell at a loss: shrink the pack, cut the
+cost, change customer, or drop it. Say so plainly.
 
 ## Output
 
@@ -78,22 +98,27 @@ Write `strategy/offer.md`:
 ```markdown
 # The offer: <name>
 ## The recurring pain (one sentence, in the customer's words)
-## The bundle (counted unit + total price + anchor reference)
-## The mechanic (one-time / subscription / prepaid pack; cap rules)
-## Who it is for, precisely (reachable, not aspirational)
+## The pack (counted unit, total price, reference price)
+## The mechanic (one-time / subscription / prepaid; cap and carry-over)
+## The numbers (cost, margin, fixed costs, break-even, assumptions)
+## Who it is for, precisely
 ## The first 30 days: how the first customers get in
 ## What would make this offer fail
 ```
 
-Then give the user the offer in one paragraph they could say out loud —
-the method's offers are spoken, not written.
+For the first 30 days, prefer a **limited pre-sale**: announce a date, take for
+example 10 orders reserved in advance, deliver, then move to 20 and add a day.
+You produce what is already sold. When the product allows it, let the first
+customers compose it: the choices they repeat become the range.
+
+Then give the offer in one paragraph the user could say out loud, with the
+margin and the break-even on a separate line.
 
 ## Rules
 
-- One offer, done well. Do not produce a menu of five options — the method
-  bets on one machine and tunes it.
-- Every price needs a reason tied to the customer's wallet, not the
-  founder's costs plus margin. Costs matter later (`/strategy-board`'s CFO
-  questions); the offer first needs a yes.
-- If the product is digital or a service, the same moves apply — replace
-  "tenues" with whatever the counted unit is.
+- One offer, in at most three sizes (small, medium, large), each with its own
+  positive margin.
+- A price has two limits: the cost below, the customer's wallet above.
+- With no known cost, the offer stays a **draft** and the document says so.
+- A deliberate loss (a sample, a first purchase) has a budget and an end date.
+- For a service or a digital product, time spent is a cost.

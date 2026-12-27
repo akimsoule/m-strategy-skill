@@ -1,7 +1,13 @@
 {
   "name": "m-strategy-skill",
-  "description": "Seven free Claude skills that pressure-test a business the way the TikTok creator @mister_strategies does: a four-member board, market capacity, founder commitment, offer design, image-vs-reality audit, a content playbook and deal innovation. Free, MIT.",
-  "version": "1.0.0",
+  "description": "Seven free Claude skills that test a business before you launch it: a board, a market analyst, a founder check, an offer designer with margin and break-even, an image audit, a content plan and a deal architect. Free, MIT.",
+  "version": "2.0.0",
+  "author": {
+    "name": "akimsoule",
+    "url": "https://github.com/akimsoule"
+  },
+  "homepage": "https://github.com/akimsoule/m-strategy-skill",
+  "repository": "https://github.com/akimsoule/m-strategy-skill",
   "license": "MIT",
   "keywords": [
     "claude-code",

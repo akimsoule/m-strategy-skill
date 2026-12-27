@@ -1,79 +1,68 @@
 ---
 name: strategy-deal
 description: >-
-  Deal-structure innovation in the style of @mister_strategies' "distrac
-  électrique/stratégique": finds a powerful incumbent — utility, bank,
-  platform, government program, big retailer — whose billing, enforcement,
-  distribution or legitimacy can carry the user's product, and designs the
-  deal that lets them plug into those rails. Use when the user says "how do
-  I finance my customers", "partner with a big company", "get my product
-  distributed", "BNPL for my product", "sell through someone else's
-  channel", "creative deal structure", or has a product that needs
-  infrastructure they cannot build.
-argument-hint: "<the product or service that needs a powerful partner's rails>"
+  Your deal architect. Finds an established player (bank, mobile money
+  operator, distributor, employer, school, public program) whose billing,
+  credit, distribution or credibility can carry the product, and designs a
+  pilot where all three parties win. Use when the user says "how do I finance
+  my customers", "partner with a big company", "get my product distributed",
+  "let customers pay in installments", "creative deal structure", or has a
+  product that needs infrastructure they cannot build.
+argument-hint: "<the product or service that needs a partner>"
 ---
 
 # strategy-deal
 
-The method's most creative move: instead of fighting incumbents, plug into
-them. The canonical example — solar panels for homes, financed by banks,
-repaid automatically through the electricity bill, with the utility
-collecting and reassigning the panels when someone defaults. The utility
-got cheaper energy, the bank got secured repayment, the homeowner got solar
-at near-zero upfront. Three wins, one deal structure.
+Instead of fighting established players, plug into what they already own. The
+model case: solar panels for homes, financed by a bank and repaid in small
+amounts through the electricity bill. The home gets equipped with little
+upfront, the bank uses an existing payment channel, and the utility keeps its
+customers. It is a pattern to think with, not an existing agreement.
 
 What the user typed after `/strategy-deal`: `$ARGUMENTS`. If blank, read
-`strategy/idea.md`.
+`strategy/idea.md`, and `strategy/offer.md` if it exists. Answer in the user's
+language.
 
 ## The method
 
-### 1. Name what the product needs that the user cannot build
+### 1. Name what is missing
 
-List the rails the business would need to own to scale: billing
-infrastructure, credit, collection/enforcement, distribution, trust,
-licensing, logistics. Most small businesses fail not on product but on
-missing rails. Be specific — "distribution" is vague; "the ability to
-reach 10,000 households monthly" is a rail.
+Billing, credit, collection, distribution, trust, licensing, logistics. Be
+specific: "distribution" is vague, "reaching 10,000 homes a month" is not.
 
-### 2. Find who already owns those rails
+### 2. Find who already owns it
 
-For each needed rail, ask: who in this market already owns it, and what do
-they want? The method's insight is that incumbents have problems the user's
-product can solve — the utility wants distributed generation and fewer
-defaulters; the bank wants secured lending; the platform wants content;
-the government wants employment and tax revenue. The deal exists where the
-user's product solves the incumbent's problem while the incumbent's rails
-solve the user's problem.
-
-Brainstorm candidates concretely: the electricity/water company, banks and
-microfinance, mobile money operators, big retailers and wholesalers,
-employers and schools, municipalities, NGOs and development programs,
-churches and community organizations, other entrepreneurs with complementary
-products.
+For each need: who has it, and what do they want? The deal exists where the
+product solves the partner's problem while the partner solves the user's.
+Leads: banks and microfinance, mobile money operators, savings groups and
+cooperatives, wholesalers and large shops, employers, schools, city councils,
+NGOs, religious communities, complementary entrepreneurs.
 
 ### 3. Design the three-way win
 
-For each candidate partner, write the deal so all three parties win
-plainly — user, incumbent, customer:
+For each possible partner:
 
-- **What the incumbent gives**: the rail (billing, credit, shelf space,
-  enforcement, legitimacy).
-- **What the incumbent gets**: their problem solved, a new revenue line, a
-  metric improved, risk reduced.
-- **What can go wrong for them**: defaults, reputation, operational
-  burden — and how the deal structure absorbs it (insurance, capped
-  exposure, pilot size).
+- **What they bring**: billing, credit, shelf space, credibility.
+- **What they gain**: a problem solved, revenue, less risk.
+- **What can go wrong for them**: defaults, reputation, workload, and how the
+  deal absorbs it (small pilot, capped exposure).
+- **What the customer risks**: total cost, what happens if they pay late, how
+  they can leave.
 
-The solar example's elegance: the utility's bill IS the collection
-mechanism, so default risk is handled by disconnection, not by lawsuits.
-Ask: what is the user's equivalent of "the bill" — the existing flow that
-already collects money or enforces behavior?
+Look for the equivalent of "the bill": a flow that already collects money
+regularly (airtime top-up, salary, membership dues, school fees).
 
-### 4. Start as a pilot, not a partnership
+### 4. Check the user still wins
 
-The method favors small, provable deals: one neighborhood, one batch of
-customers, one billing cycle. Incumbents say yes to pilots and fear
-partnerships. Define the pilot's success metric before approaching anyone.
+Redo the margin from `/strategy-offer` with the partner's commission, the
+payment delay and defaults. A partner who pays after 60 days can drain a small
+business's cash even if every sale is profitable.
+
+### 5. Start with a pilot
+
+One neighborhood, one batch of customers, one payment cycle. Match the
+installment to what the customer already pays, so it does not feel like an
+extra cost. Define the success metric before approaching anyone.
 
 ## Output
 
@@ -81,20 +70,23 @@ Write `strategy/deal.md`:
 
 ```markdown
 # Deal map: <product>
-## The rails needed (list)
-## Candidate incumbents (3-5, with what each owns and what they want)
-## The best deal structure (three-way win, written plainly)
+## What is missing
+## Possible partners (3 to 5: what they have, what they want)
+## The best structure (three winners)
+## The numbers for the user (margin, payment delay, defaults)
 ## The pilot: size, duration, success metric
-## The ask: the one sentence to pitch the incumbent
-## What kills this deal
+## The ask: the sentence to say to the partner
+## What would kill this deal
 ```
 
 ## Rules
 
-- The deal must be win-win-win. A deal where the user wins and the
-  incumbent loses will be killed by the incumbent's next manager.
-- Do not pitch "partnership" vaguely. Pitch the pilot with the metric.
-- Formalize nothing yet — this skill designs the structure; contracts and
-  lawyers come after the incumbent says yes to the pilot.
-- If no incumbent makes sense, say so and explain why — sometimes the
-  answer is that the product must build its own rails first.
+- If one party loses, the deal will not last.
+- Do not ask for "a partnership": propose a pilot and its metric.
+- Do not use cutting off water, power or wages as leverage against late payers.
+  Plan for deferral, equipment return or a guarantee.
+- Credit, insurance and collecting money are often regulated: have a
+  professional check the local rules and the contract **before** taking money
+  from the first pilot customer.
+- Never claim a partner is interested without checking.
+- If no partner fits, say so and explain why.

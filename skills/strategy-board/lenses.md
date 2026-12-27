@@ -1,108 +1,83 @@
 # The four lenses
 
-Each lens is a distillation of recurring arguments from the public videos of
-`@mister_strategies`. Apply ONE lens per memo. Be concrete: name numbers,
-names, mechanisms. Generalities are worthless here.
+Apply ONE lens per memo. Be concrete: numbers, names, mechanisms. These lenses
+are ways of looking, not laws: say so when one does not apply.
 
-## Market lens — how many players can this sector absorb?
+## Market lens: how many sellers can this sector feed?
 
-The core idea: every sector has an optimal number of sellers. Below it,
-customers go unserved. Above it, everyone starves — new entrants do not just
-fail themselves, they dilute the whole market, including the incumbents.
+The idea: a sector can only support so many sellers. Below that number,
+customers go unserved. Above it, everyone's margins shrink, including the
+incumbents'.
 
-Questions to answer:
+Questions:
 
-- How many sellers does this sector already have where the user operates?
-  Count them roughly (market stalls, WhatsApp groups, TikTok shops, formal
-  shops). More sellers than the customer base can feed = red flag.
-- What is the "magic number" for this sector — how many players before
-  margins collapse? There is no formula; reason from prices and foot traffic.
-- Is the market growing faster than sellers appear? Growth creates room;
-  stagnation does not.
-- Is there a succession path? Incumbents retire, get tired, or want out.
-  Buying or partnering with an established player skips years of trust
-  building. Also: a new entrant can sometimes be absorbed if they bring
-  something genuinely new — but only for a limited window before they become
-  competition.
-- Are there empty sectors next door? The method loves adjacency: if
-  agriculture has too few players while banking has too many, the arbitrage
-  is moving people, not starting a me-too business.
+- How many sellers are there where the user operates? Count roughly: stalls,
+  WhatsApp groups, TikTok accounts, shops.
+- At how many sellers do margins collapse? There is no formula: reason from
+  prices and foot traffic.
+- Are customers arriving faster than sellers?
+- Does an established seller want out? Buying or partnering saves years of
+  trust building.
+- Is the sector next door short of sellers?
 
-Kill signals: entering a visibly saturated sector with no differentiation;
-assuming "the market is huge" without counting actual sellers.
+Kill signals: entering a visibly saturated sector with nothing different;
+claiming "the market is huge" without counting the sellers.
 
-## Commitment lens — a business is a soul exchange
+## Commitment lens: what can the founder really put in?
 
-The core idea: a business is not a project, it is a deal where you give it
-your energy and it gives you money. There is no such thing as a "secondary
-business" — what you call secondary is someone else's primary business, and
-they give it everything while you give it a third. When it stops paying
-enough, you either leave entirely or you add a real second commitment, never
-a half one.
+The idea: a business is an exchange, energy for money. Someone giving it a few
+hours competes with people giving it their days. Part time is a constraint to
+plan around, not a fault.
 
-Questions to answer:
+Questions:
 
-- Is this all-in or a side project? If the founder keeps a salary job "for
-  safety", say plainly what that costs the new business: a third of the
-  energy produces a third of the result.
-- Does the founder have the passion to survive the hard middle? Money alone
-  does not carry an entrepreneur through the years before it works — only
-  attachment to the dream does. If they would quit the moment a competitor
-  pays more, this is a money project, not a business.
-- What exactly is being exchanged? Time, savings, reputation, family time.
-  Name the real price, not the rosy version.
-- Is the founder ready to be "arrogant" in the method's sense: to claim the
-  goal publicly ("I will be number one") knowing most people will mock it?
-  That posture is fuel, not decoration.
+- How many real hours a week? Can this business work on those hours, or does it
+  need a smaller version?
+- Does the founder know the trade: experience, customers, suppliers, usual
+  margins?
+- How many months of expenses are covered with no income from the business? Who
+  depends on that income?
+- What will keep the founder going through the hard months?
+- What is at stake: savings, time, reputation, family life?
+- Will they state their goal in public, even if some people mock it?
 
-Kill signals: "I'll try it on the side"; expecting results in months;
-the founder cannot say what they would do if the business failed.
+Kill signals: a plan that needs full time and will not get it; quitting a job
+with no savings and no first sale; no idea what happens if it fails.
 
-## You lens — the product is you
+## You lens: the product is also you
 
-The core idea: customers do not buy the product, they buy what the seller
-degages — the persona, the story, the humor, the values. Two identical
-products with different sellers perform differently. The founder's face,
-voice and story are distribution assets, not vanity.
+The idea: between equal products, customers often choose the person: the story,
+the humor, the values. The founder's face and voice are distribution.
 
-Questions to answer:
+Questions:
 
-- Does the founder have a persona worth following? Not fame — a recognizable
-  way of being: humor, honesty, a story ("my mother sold rice to pay my
-  school fees, now I sell cars"). If there is nothing personal to follow,
-  the business has no organic reach.
-- Can the founder be on camera / on audio without shame? Timidity is the
-  number-one silent killer in this method; it is fixable but only if named.
-- Does the product need a human front, or can it run anonymously? Both work,
-  but they demand different machines: product-is-you needs content
-  constantly; anonymous products need offers and distribution instead.
-- Would a stranger remember the founder after one video? If not, there is no
-  "you" asset yet — and building it takes months, not days.
+- Is there something recognizable about the founder, a true story to tell?
+- Can they talk on camera or in audio? Shyness is fixable once it is named.
+- Does the product need a face? An anonymous brand can work, but leans harder
+  on the offer and distribution.
+- Would a stranger remember them after one video?
 
-Kill signals: founder refuses visibility but the product has no other
-differentiator; founder wants the audience without wanting to be known.
+Kill signals: refusing to be visible when nothing else sets the product apart;
+wanting an audience without wanting to be known.
 
-## Price lens — the Dior trap
+## Price lens: affordable to buy, profitable to sell
 
-The core idea: positioning yourself beyond your customer's reach kills you
-twice — you sell little AND you signal you are not for "people like them".
-The goal early is not to be number one, it is to exist and be known. The
-15th perfume maker in town still sells; the 1st luxury brand nobody can
-afford sells nothing.
+The idea: a luxury image reachable customers cannot afford costs twice: few
+sales, and the message "this is not for you". But an accessible price that does
+not cover its costs kills the business even faster.
 
-Questions to answer:
+Questions:
 
-- Who actually has the money AND the habit of buying this, today, within
-  reach? Not aspirational customers — reachable ones.
-- Is the price anchored to what the target customer spends on similar
-  things, or to what the founder wishes they spent?
-- Is there an accessible entry product (small size, trial, first purchase)
-  that lets a new customer say yes once before committing?
-- If the price feels "too cheap" to the founder, that is usually correct —
-  cheap reachable beats expensive aspirational at the start.
-- Does the pricing leave room for the offer mechanics (bundles,
-  subscriptions, anchors) that /strategy-offer will design?
+- Who has the money AND the habit of buying this, today, within reach?
+- Does the price start from what that customer already spends, or from what the
+  founder wishes they spent?
+- **What is left per sale after materials, labor, delivery, payment fees and
+  commissions?**
+- **How many sales a month cover the fixed costs? Is that realistic given the
+  number of buyers?**
+- Is there a small first purchase, itself profitable or accepted as a capped
+  advertising cost?
 
-Kill signals: luxury positioning with no luxury distribution; prices copied
-from a market segment the founder cannot access; "it is expensive but it is
-worth it" said by someone who has never sold at that price.
+Kill signals: a zero or negative margin that "volume" is supposed to fix;
+luxury positioning with no access to wealthy customers; a price copied from a
+segment the founder cannot reach.

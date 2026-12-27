@@ -3,15 +3,15 @@
   "name": "m-strategy-skill",
   "description": "The M. Strategy skill pack for Claude",
   "owner": {
-    "name": "m-strategy-skill contributors"
+    "name": "akimsoule"
   },
   "plugins": [
     {
       "name": "m-strategy-skill",
-      "description": "Seven Claude skills that test a business before you launch it: a board, a market-capacity analyst, a commitment check, an offer designer, an image audit, a content playbook and a deal innovator.",
+      "description": "Seven Claude skills that test a business before you launch it: a board, a market analyst, a founder check, an offer designer with margin and break-even, an image audit, a content plan and a deal architect.",
       "source": "./",
       "category": "productivity",
-      "homepage": "https://github.com/m-strategy-skill"
+      "homepage": "https://github.com/akimsoule/m-strategy-skill"
     }
   ]
 }
